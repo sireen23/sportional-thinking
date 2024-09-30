@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Squares Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="images/shir_logo_white.png" alt="App Logo" class="logo">
+        <label >SPORTIONAL </br>THINKING</label>
+        <div class="separator"></div>
+        <nav class="nav-links">
+            <!-- Language Dropdown -->
+            <div class="custom-select-wrapper">
+                <select id="language-select" class="custom-select" onchange="changeLanguage(this.value)">
+                    <option value="en" selected>English</option>
+                    <option value="he">עברית</option>
+                    <option value="ar">العربية</option>
+                </select>
+            </div>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="#" class="nav-link">LOG IN</a>
+            <a href="register.html" class="nav-link">Register</a>
+            <a href="#" class="nav-link">Link 3</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="codes-options">
+            <button class="option-box green" id="startPosition" data-key="startPosition">start position of the body</button>
+            <button class="option-box white" id="repeat" disabled data-key="repeat">repeat</button>
+            <button class="option-box blue" id="addJoint" disabled data-key="addJoint">add joint</button>
+            <button class="option-box pink" id="organ" disabled data-key="organ">organ</button>
+            <button class="option-box yellow" id="movement" disabled data-key="movement">movement</button>
+        </div>
+
+        <div class="code-screen">
+            <button class="triangle-button hidden" id="triangleButton1">
+                <span class="button-label" data-key="triangleButton1">standing</span>
+            </button>
+            <button class="triangle-button hidden" id="triangleButton2">
+                <span class="button-label" data-key="triangleButton2">lying</span>
+            </button>
+            <button class="triangle-button hidden" id="triangleButton3">
+                <span class="button-label" data-key="triangleButton3">standing on four</span>
+            </button>
+        </div>
+
+        <div class="buttons-container">
+            <button class="play-button">
+                <div class="play-icon"></div>
+            </button>
+
+            <button class="reset-button" id="resetButton">
+                <img src="images/reset-icon.png" alt="Reset Icon">
+            </button>
+            
+            <button class="new-button" id="newButton">
+                <img src="images/question-sign.png" alt="New Icon">
+            </button>
+
+            <button class="enlarge-button" disabled>
+                <img src="images/enlarge-icon.png" alt="Enlarge Icon">
+            </button>
+
+            <button class="enable-buttons" id="unlockButton">
+                <img src="images/hide.png" alt="Unlock Icon"> <!-- Initial icon -->
+            </button>
+        </div>
+
+        <div class="video-and-info">
+            <div class="video-div">video of what come out of the code</div>
+            <div class="video-info" data-key="videoInfo">data and information - working muscles, Number of repetitions for each muscle, Common mistakes</div>
+        </div>
+    </div>
+
+    <!-- JavaScript files -->
+    <script src="index.js"></script>
+    <script src="unlock-buttons.js"></script> <!-- Add this line for unlock-buttons.js -->
+</body>
+</html>

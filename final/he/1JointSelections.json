@@ -1,0 +1,299 @@
+[
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "מרפק",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "elbow_flexion.mp4",
+        "info": "שרירים מטרה: Biceps Brachii. טעויות נפוצות: אי שימוש בייצוב הסקפולה, תנועת הגב"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "מרפק",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "התנועה של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "חלק גוף עליון",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "upper_body_flexion.mp4",
+        "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "חלק גוף עליון",
+        "movement": "פשיטה",
+        "contenttype": "video",
+        "outcome": "upper_body_extension.mp4",
+        "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ברך",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "knee_flexion.mp4",
+        "info": "זה אפשרי, אך אין תרגילים בצורה זו,התנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ברך",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "התנועה של האיבר אינה אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ירך",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "pelvis_flexion.mp4",
+        "info": "זה אפשרי, אך אין תרגילים בצורה זו, והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ירך",
+        "movement": "פשיטה",
+        "contenttype": "video",
+        "outcome": "hip_extension.mp4",
+        "info": "שריר עיקרי: שריר הישבן. טעויות נפוצות: תנועה של הגב"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "כתף",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "shoulder_flexion.mp4",
+        "info": "שריר עיקרי:כתף קדמית.טעויות נפוצות : תנועה פנימית של הכתף "
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "כתף",
+        "movement": "פשיטה",
+        "contenttype": "image",
+        "outcome": "shoulder_extension.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה זו"
+    },
+
+
+
+
+
+
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "מרפק",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "elbow_flexion_lying.mp4",
+        "info": "שריר עיקרי: דו ראשי. טעויות נפוצות: חוסר יציבות של השכמה, תנועת של הגב"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "מרפק",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "חלק גוף עליון",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "upperBodyFlexion_lying.mp4",
+        "info": "שריר עיקרי: שרירי בטן. טעויות נפוצות: הגנה קדימהשל הצוואר"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "חלק גוף עליון",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ברך",
+        "movement": "כפיפה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ברך",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ירך",
+        "movement": "כפיפה",
+        "contenttype": "video",
+        "outcome": "pelvis_flexion_lying.mp4",
+        "info": "שריר עיקרי: שרירי הבטן, מיצב כל. טעויות נפוצות: תנועה של הגב התחתון."
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "ירך",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "כתף",
+        "movement": "כפיפה",
+        "contenttype": "image",
+        "outcome": "25.png",
+        "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+    },
+    {
+        "start_position": "שכיבה",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "כתף",
+        "movement": "פשיטה",
+        "outcome": "Not possible",
+        "info": "תנועת של האיבר לא אפשרית במנח גוף התחלתי זה"
+    },
+
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "מרפק",
+            "movement": "כפיפה",
+            "contenttype": "video",
+            "outcome": "elbow_flexion_onFour.mp4",
+            "info": "שרירי מטרה: שרירי הבטן, אלכסוניים חיצוניים ופנימיים. טעויות נפוצות: קריסה של האגן"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "מרפק",
+            "movement": "פשיטה",
+            "outcome": "Not possible",
+            "info": "תנועת האיבר אינה אפשרית במצב התחלה זה"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "חלק גוף עליון",
+            "movement": "כפיפה",
+            "contenttype": "image",
+            "outcome": "41.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "חלק גוף עליון",
+            "movement": "פשיטה",
+            "contenttype": "image",
+            "outcome": "40.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "ברך",
+            "movement": "כפיפה",
+            "contenttype": "image",
+            "outcome": "42.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו, וזה אפשרי רק עם רגל אחת"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "ברך",
+            "movement": "פשיטה",
+            "outcome": "Not possible",
+            "info": "תנועת האיבר אינה אפשרית במצב התחלה זה"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "ירך",
+            "movement": "כפיפה",
+            "outcome": "Not possible",
+            "info": "תנועת האיבר אינה אפשרית במצב התחלה זה"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "ירך",
+            "movement": "פשיטה",
+            "contenttype": "image",
+            "outcome": "43.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו, וזה אפשרי רק עם רגל אחת"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "כתף",
+            "movement": "כפיפה",
+            "contenttype": "image",
+            "outcome": "44.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו"
+        },
+        {
+            "start_position": "עמידה על ארבע",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "כתף",
+            "movement": "פשיטה",
+            "contenttype": "image",
+            "outcome": "45.png",
+            "info": "זה אפשרי, אך אין תרגילים בצורה זו, וזה אפשרי רק עם רגל אחת"
+        }
+    
+]

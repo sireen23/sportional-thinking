@@ -1,0 +1,2347 @@
+[
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "upper body part"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "2.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "elbow"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "2.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "upper body part"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "3.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "elbow"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "3.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "upper body part"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "elbow"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "upper body part"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "elbow"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "knee"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "4.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "elbow"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "4.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "knee"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "elbow"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "knee"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "elbow"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "knee"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's & Elbow's movements are not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "elbow"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's & Elbow's movements are not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "pelvis"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "5.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "elbow"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "5.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "pelvis"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "6.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "elbow"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "6.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "pelvis"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "elbow"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "pelvis"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "elbow"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "shoulder"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "7.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "elbow"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "7.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "shoulder"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "video",
+        "outcome": "Seated Row (Machine).mp4",
+        "info": "Usually performed while sitting. Target muscles: Latissimus dorsi, Rhomboids. Common mistakes: movement of the back"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "elbow"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "video",
+        "outcome": "Seated Row (Machine).mp4",
+        "info": "Usually performed while sitting. Target muscles: Latissimus dorsi, Rhomboids. Common mistakes: movement of the back"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "shoulder"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "elbow"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "shoulder"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "elbow"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Elbow's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "knee"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "9.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "upper body part"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "9.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "knee"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "upper body part"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "knee"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "67.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "knee"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "upper body part"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "pelvis"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "10.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "upper body part"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "10.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "pelvis"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "11.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "upper body part"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "11.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "pelvis"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "12.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "pelvis"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "13.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "shoulder"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "14.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "upper body part"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "14.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "shoulder"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "15.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "upper body part"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "15.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "shoulder"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "16.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["upper body part", "shoulder"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "16.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "upper body part"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "16.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "pelvis"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "video",
+        "outcome": "squat.mp4",
+        "info": "Target muscles: Quadriceps femoris and Gluteus maximus. Common mistakes: knee collapse, Back is not straight."
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "knee"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "video",
+        "outcome": "squat.mp4",
+        "info": "Target muscles: Quadriceps femoris and Gluteus maximus. Common mistakes: knee collapse, Back is not straight."
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "pelvis"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "18.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "knee"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "18.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "pelvis"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "knee"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "pelvis"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "knee"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "shoulder"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "19.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "knee"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "19.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "shoulder"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "20.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "knee"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "20.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "shoulder"],
+        "movements": ["extension", "flexion"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "knee"],
+        "movements": ["flexion", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["knee", "shoulder"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "knee"],
+        "movements": ["extension", "extension"],
+        "outcome": "Not possible",
+        "info": "Knee's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "shoulder"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "21.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "pelvis"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "21.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "shoulder"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "picture",
+        "outcome": "22.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "pelvis"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "22.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "shoulder"],
+        "movements": ["extension", "flexion"],
+        "contenttype": "picture",
+        "outcome": "23.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["pelvis", "shoulder"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "23.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["shoulder", "pelvis"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "23.png",
+        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+
+
+    
+
+
+        
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "26.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "elbow"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "26.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "elbow"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "elbow"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "elbow"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "27.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "elbow"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "27.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "29.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "elbow"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "29.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "elbow"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "elbow"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "68.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "elbow"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "68.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "elbow"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "elbow"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's & Pelvis's movement are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "elbow"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's & Pelvis's movement are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "31.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "elbow"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "31.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Elbow`s movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "31.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "elbow"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Elbow's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "32.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "32.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "33.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "upper body part"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "33.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "upper body part"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "video",
+            "outcome": "Jack_Knife_Sit_up.mp4",
+            "info": "It is also possible with bent knees. Target muscles: Rectus abdominis, Iliacus, Psoas major. Common mistakes: movement in the lumbar spine."
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "Jack_Knife_Sit_up.mp4",
+            "info": "It is also possible with bent knees. Target muscles: Rectus abdominis, Iliacus, Psoas major. Common mistakes: movement in the lumbar spine."
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "upper body part"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's & pelvis movements are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "upper body part"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's & pelvis movements are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "35.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "35.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "upper body part"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's & shoulder's movement are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "upper body part"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Upper body part's & shoulder's movement are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "34.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "34.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "knee"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "37.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "37.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "knee"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "36.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "36.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "knee"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "39.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "39.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "knee"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "38.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "38.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's movement is not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's & shoulder's movements are not possible at this starting position"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "pelvis"],
+            "movements": ["extension", "extension"],
+            "outcome": "Not possible",
+            "info": "Pelvis's & shoulder's movements are not possible at this starting position"
+        },
+    
+
+
+
+
+        
+
+
+    
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "upper body part"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "46.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "elbow"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "46.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+            
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "upper body part"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "47.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "elbow"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "47.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "upper body part"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "elbow"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "upper body part"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "elbow"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "knee"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "48.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "elbow"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "48.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+            },
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "knee"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "elbow"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "knee"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "elbow"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "knee"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's & knee movement are not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "elbow"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's & knee movement are not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "pelvis"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "elbow"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "pelvis"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "49.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "elbow"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "49.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "pelvis"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Elbow's & pelvis movement are not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "elbow"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's & pelvis movement are not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "pelvis"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "elbow"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "shoulder"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "50.png",
+                "info": "Its possible, but there are no exercises in this form"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "elbow"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "50.png",
+                "info": "Its possible, but there are no exercises in this form"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "shoulder"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "video",
+                "outcome": "push_ups.mp4",
+                "info": "Target muscles: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "elbow"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "video",
+                "outcome": "push_ups.mp4",
+                "info": "Target muscles: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "shoulder"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "elbow"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["elbow", "shoulder"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "elbow"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Elbow's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "knee"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "51.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "upper body part"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "51.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "knee"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "upper body part"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "knee"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "53.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "upper body part"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "53.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "knee"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "upper body part"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "pelvis"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "upper body part"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+
+
+            
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "pelvis"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "54.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "upper body part"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "54.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "pelvis"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "upper body part"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "pelvis"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "upper body part"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "shoulder"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "55.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "upper body part"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "55.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "shoulder"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "upper body part"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "shoulder"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "59.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "upper body part"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "59.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["upper body part", "shoulder"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "60.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "upper body part"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "60.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "pelvis"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "video",
+                "outcome": "Mountain Climbers (Parallettes).mp4",
+                "info": "Target muscles: Transverse abdominis, Rectus abdominis. Common mistakes: Bouncing your hips up and down."
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "knee"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "video",
+                "outcome": "Mountain Climbers (Parallettes).mp4",
+                "info": "Target muscles: Transverse abdominis, Rectus abdominis. Common mistakes: Bouncing your hips up and down."
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "pelvis"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "62.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "knee"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "62.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "pelvis"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "knee"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "pelvis"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "knee"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "shoulder"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "63.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "knee"],
+                "movements": ["flexion", "flexion"],
+                "contenttype": "picture",
+                "outcome": "63.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+
+
+            
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "shoulder"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "64.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "knee"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "64.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "shoulder"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "knee"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["knee", "shoulder"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "knee"],
+                "movements": ["extension", "extension"],
+                "outcome": "Not possible",
+                "info": "Knee's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "shoulder"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "pelvis"],
+                "movements": ["flexion", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "shoulder"],
+                "movements": ["flexion", "extension"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "pelvis"],
+                "movements": ["extension", "flexion"],
+                "outcome": "Not possible",
+                "info": "Pelvis's movement is not possible at this starting position"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "shoulder"],
+                "movements": ["extension", "flexion"],
+                "contenttype": "picture",
+                "outcome": "65.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "pelvis"],
+                "movements": ["flexion", "extension"],
+                "contenttype": "picture",
+                "outcome": "65.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+
+
+
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["pelvis", "shoulder"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "66.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            },
+            {
+                "start_position": "standing on four",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["shoulder", "pelvis"],
+                "movements": ["extension", "extension"],
+                "contenttype": "picture",
+                "outcome": "66.png",
+                "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+            }
+        
+
+]

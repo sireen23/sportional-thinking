@@ -1,0 +1,99 @@
+/* General header styles */
+header {
+    display: flex;
+    justify-content: space-between; /* Space between left-aligned logo-title, nav-items, and right-aligned right-elements */
+    align-items: center; /* Align items at the center vertically */
+    background-color: #e0e0e0;
+    padding: 10px 20px;
+    position: relative;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Adjusting the margin between logo-title and nav-items */
+/* Logo and title */
+.logo-title {
+    display: flex;
+    align-items: center;
+    margin-right: 20px; /* Adjust this to control the space between logo-title and nav */
+}
+
+.logo {
+    height: 40px;
+    margin-right: 10px; /* Space between the logo and the title */
+}
+
+#site-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Navigation items */
+.nav-items {
+    display: flex;
+    gap: 20px; /* Controls the space between the navigation links */
+    margin-left: 0; /* Removes unnecessary left margin */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.nav-link:hover {
+    color: #127568;
+}
+
+/* Right-aligned elements (language select, login, signup) */
+.right-elements {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Slightly reduce space between right-aligned elements */
+    margin-left: auto; /* Pushes the right-elements to the far right */
+}
+
+/* Custom Select Styles */
+.custom-select {
+    width: 120px;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* Login Button */
+.login-btn {
+    font-size: 16px;
+    padding: 8px 16px;
+    color: #127568;
+    border: 2px solid #127568;
+    background-color: transparent;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: rgba(18, 117, 104, 0.1); /* Slight hover effect */
+}
+
+/* Sign Up Button (Primary Button) */
+.sign-up-btn {
+    font-size: 16px;
+    padding: 8px 16px;
+    color: #fff;
+    background-color: #127568;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.sign-up-btn:hover {
+    background-color: #0f635a;
+}

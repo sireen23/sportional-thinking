@@ -1,0 +1,304 @@
+[
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "elbow",
+      "movement": "flexion",
+      "contenttype": "video",
+      "outcome": "elbow_flexion.mp4",
+      "info": "Target muscles: Brachialis, Brachioradialis, Biceps Brachii. Common mistakes: not using scapular stabilization, movement of the back"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "elbow",
+      "movement": "extension",
+      "outcome": "Not possible",
+      "info": "The organ's movement is not possible at this starting position"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "upper body part",
+      "movement": "flexion",
+      "contenttype": "video",
+      "outcome": "upper_body_flexion.mp4",
+      "info": "Its possible, but there are no exercises in this form"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "upper body part",
+      "movement": "extension",
+      "contenttype": "video",
+      "outcome": "upper_body_extension.mp4",
+      "info": "Its possible, but there are no exercises in this form"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "knee",
+      "movement": "flexion",
+      "contenttype": "video",
+      "outcome": "knee_flexion.mp4",
+      "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "knee",
+      "movement": "extension",
+      "outcome": "Not possible",
+      "info": "The organ's movement is not possible at this starting position"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "pelvis",
+      "movement": "flexion",
+      "contenttype": "video",
+      "outcome": "pelvis_flexion.mp4",
+      "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "pelvis",
+      "movement": "extension",
+      "contenttype": "video",
+      "outcome": "hip_extension.mp4",
+      "info": "Target muscles: Hamstrings, Gluteus Maximus. Common mistakes: movement of the back"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "shoulder",
+      "movement": "flexion",
+      "contenttype": "video",
+      "outcome": "shoulder_flexion.mp4",
+      "info": "Target muscles: Coracobrachialis, Clavicular part of pectoralis major, Anterior Deltoid. Common mistakes: shoulder internal rotation"
+  },
+  {
+      "start_position": "standing",
+      "repeat": 10,
+      "joint": 1,
+      "organ": "shoulder",
+      "movement": "extension",
+      "contenttype": "image",
+      "outcome": "shoulder_extension.png",
+      "info": "Its possible, but there are no exercises in this form"
+  },
+
+
+
+
+
+
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "elbow",
+        "movement": "flexion",
+        "contenttype": "video",
+        "outcome": "elbow_flexion_lying.mp4",
+        "info": "Target muscles: Biceps Brachii. Common mistakes: not using scapular stabilization, movement of the back"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "elbow",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "upper body part",
+        "movement": "flexion",
+        "contenttype": "video",
+        "outcome": "upperBodyFlexion_lying.mp4",
+        "info": "Target muscles: External and internal oblique, Rectus abdominis. Common mistakes: pulling forward the neck."
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "upper body part",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "knee",
+        "movement": "flexion",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "knee",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "pelvis",
+        "movement": "flexion",
+        "contenttype": "video",
+        "outcome": "pelvis_flexion_lying.mp4",
+        "info": "Target muscles: Rectus abdominis iliacus, psoas major transverse abdominis. Common mistakes: movement in the lumbar spine."
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "pelvis",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "shoulder",
+        "movement": "flexion",
+        "contenttype": "image",
+        "outcome": "shoulder_flexion_lyng.png",
+        "info": "It's possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "laying",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "shoulder",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+   
+    
+
+
+
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "elbow",
+        "movement": "flexion",
+        "contenttype": "video",
+        "outcome": "elbow_flexion_onFour.mp4",
+        "info": "Target muscles: Rectus abdominis, external oblique, internal oblique. Common mistakes: collapse of pelvis"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "elbow",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "upper body part",
+        "movement": "flexion",
+        "contenttype": "image",
+        "outcome": "41.png",
+        "info": "It's possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "upper body part",
+        "movement": "extension",
+        "contenttype": "image",
+        "outcome": "40.png",
+        "info": "It's possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "knee",
+        "movement": "flexion",
+        "contenttype": "image",
+        "outcome": "42.png",
+        "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "knee",
+        "movement": "extension",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "pelvis",
+        "movement": "flexion",
+        "outcome": "Not possible",
+        "info": "The organ's movement is not possible at this starting position"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "pelvis",
+        "movement": "extension",
+        "contenttype": "image",
+        "outcome": "43.png",
+        "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "shoulder",
+        "movement": "flexion",
+        "contenttype": "image",
+        "outcome": "44.png",
+        "info": "It's possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing on four",
+        "repeat": 10,
+        "joint": 1,
+        "organ": "shoulder",
+        "movement": "extension",
+        "contenttype": "image",
+        "outcome": "45.png",
+        "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+    }
+
+
+]

@@ -1,0 +1,1166 @@
+[
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "חלק גוף עליון"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "2.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "מרפק"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "2.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "חלק גוף עליון"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "3.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "חלק גוף עליון"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "חלק גוף עליון"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ברך"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "4.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ברך"],
+        "movements": ["כפיפה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ברך"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ברך"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק והברך לא אפשריים במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ירך"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "5.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ירך"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "6.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ירך"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "ירך"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "כתף"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "7.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "כתף"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "video",
+        "outcome": "Seated Row (Machine).mp4",
+        "info": "בדרך כלל מבצעים את התרגיל בישיבה. שריר עיקרי: טרפזים ומעויינים. טעויות נפוצות: תנועה של הגב"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "כתף"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["מרפק", "כתף"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ברך"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "9.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ברך"],
+        "movements": ["כפיפה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ברך"],
+        "movements": ["פשיטה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "67.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ברך"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ירך"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "10.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ירך"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "11.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ירך"],
+        "movements": ["פשיטה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "12.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "ירך"],
+        "movements": ["פשיטה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "13.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "כתף"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "14.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "כתף"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "15.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "כתף"],
+        "movements": ["פשיטה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "16.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["חלק גוף עליון", "כתף"],
+        "movements": ["פשיטה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "17.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "ירך"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "video",
+        "outcome": "squat.mp4",
+        "info": "שריר עיקרי: ארבע ראשי ושריר הישבן. טעויות נפוצות: קריסה של הברך, גב לא ישר"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "ירך"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "18.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "ירך"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "ירך"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "כתף"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "19.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "כתף"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "20.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "כתף"],
+        "movements": ["פשיטה", "כפיפה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ברך", "כתף"],
+        "movements": ["פשיטה", "פשיטה"],
+        "outcome": "Not possible",
+        "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ירך", "כתף"],
+        "movements": ["כפיפה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "21.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ירך", "כתף"],
+        "movements": ["כפיפה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "22.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ירך", "כתף"],
+        "movements": ["פשיטה", "כפיפה"],
+        "contenttype": "picture",
+        "outcome": "23.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+    {
+        "start_position": "עמידה",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["ירך", "כתף"],
+        "movements": ["פשיטה", "פשיטה"],
+        "contenttype": "picture",
+        "outcome": "24.png",
+        "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+    },
+
+
+
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "חלק גוף עליון"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "26.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "חלק גוף עליון"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "חלק גוף עליון"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "חלק גוף עליון"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ברך"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "27.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ברך"],
+            "movements": ["כפיפה", "פשיטה"],
+            "contenttype": "picture",
+            "outcome": "29.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ברך"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ברך"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ירך"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "68.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ירך"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ירך"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "ירך"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק והירך לא אפשריים במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "כתף"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "31.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "כתף"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "כתף"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["מרפק", "כתף"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ברך"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "32.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ברך"],
+            "movements": ["כפיפה", "פשיטה"],
+            "contenttype": "picture",
+            "outcome": "33.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ברך"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ברך"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ירך"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "video",
+            "outcome": "Jack_Knife_Sit_up.mp4",
+            "info": "אפשרי גם בכיפוף ברכיים. שריר עיקרי: שרירי בטן, מותן כסל. טעויות נפוצות: תנועה של הגב התחתון."
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ירך"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ירך"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "ירך"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון והירך לא אפשריים במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "כתף"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "35.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "כתף"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "כתף"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["חלק גוף עליון", "כתף"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של החלק גוף העליון והכתף לא אפשריים במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "ירך"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "34.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "ירך"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "ירך"],
+            "movements": ["פשיטה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "37.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "ירך"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "כתף"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "36.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "כתף"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "כתף"],
+            "movements": ["פשיטה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "39.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ברך", "כתף"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ירך", "כתף"],
+            "movements": ["כפיפה", "כפיפה"],
+            "contenttype": "picture",
+            "outcome": "38.png",
+            "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ירך", "כתף"],
+            "movements": ["כפיפה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הכתף לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ירך", "כתף"],
+            "movements": ["פשיטה", "כפיפה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+        },
+        {
+            "start_position": "שכיבה",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["ירך", "כתף"],
+            "movements": ["פשיטה", "פשיטה"],
+            "outcome": "Not possible",
+            "info": "התנועה של הירך והכתף לא אפשריים במנח גוף התחלתי זה"
+        },
+
+
+
+
+
+
+        
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "חלק גוף עליון"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "46.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "חלק גוף עליון"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "47.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "חלק גוף עליון"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "חלק גוף עליון"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ברך"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "48.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ברך"],
+                "movements": ["כפיפה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ברך"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ברך"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק והברך לא אפשריים במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ירך"],
+                "movements": ["כפיפה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ירך"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "49.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ירך"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק והירך לא אפשריים במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "ירך"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "כתף"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "50.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "כתף"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "video",
+                "outcome": "push_ups.mp4",
+                "info": "שריר עיקרי: חזה. טעויות נפוצות: קירוב והרחק של השכמות, פשיטה בגב."
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "כתף"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["מרפק", "כתף"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של המרפק לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ברך"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "51.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ברך"],
+                "movements": ["כפיפה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ברך"],
+                "movements": ["פשיטה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "53.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ברך"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ירך"],
+                "movements": ["כפיפה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ירך"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "54.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ירך"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "ירך"],
+                "movements": ["פשיטה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "כתף"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "55.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "כתף"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "56.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "כתף"],
+                "movements": ["פשיטה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "59.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["חלק גוף עליון", "כתף"],
+                "movements": ["פשיטה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "60.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "ירך"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "video",
+                "outcome": "Mountain Climbers (Parallettes).mp4",
+                "info": "שריר עיקרי: שרירי הבטן. טעויות נפוצות: הרמה והורדה של האגן"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "ירך"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "62.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על רגל אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "ירך"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "ירך"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "כתף"],
+                "movements": ["כפיפה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "63.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "כתף"],
+                "movements": ["כפיפה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "64.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "כתף"],
+                "movements": ["פשיטה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ברך", "כתף"],
+                "movements": ["פשיטה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הברך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ירך", "כתף"],
+                "movements": ["כפיפה", "כפיפה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ירך", "כתף"],
+                "movements": ["כפיפה", "פשיטה"],
+                "outcome": "Not possible",
+                "info": "התנועה של הירך לא אפשרית במנח גוף התחלתי זה"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ירך", "כתף"],
+                "movements": ["פשיטה", "כפיפה"],
+                "contenttype": "picture",
+                "outcome": "65.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            },
+            {
+                "start_position": "עמידה על ארבע",
+                "repeat": 10,
+                "joints": 2,
+                "organs": ["ירך", "כתף"],
+                "movements": ["פשיטה", "פשיטה"],
+                "contenttype": "picture",
+                "outcome": "66.png",
+                "info": "זה אפשרי, אבל אין תרגילים בצורה הזו והתנועה אפשרית רק על יד אחת"
+            }
+        
+        
+    
+    
+]

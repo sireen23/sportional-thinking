@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportional Thinking</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css"> <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="header.css"> <!-- Link to the header-specific CSS file -->
+</head>
+<body>
+
+    <!-- Empty container where header.html will be loaded -->
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <!-- Left section: Main and Secondary Titles -->
+        <div class="left-section">
+            <h1 class="main-title">Best solution And Grow Your Business Easier Than Ever</h1>
+            <p class="secondary-title">Hello world, new mission detected, and we are trying to solve it as fast as we could. We want our customers to be happy so we can get excellent grade!</p>
+        </div>
+
+        <!-- Right section: Image, Transparent Box, and Background Boxes -->
+        <div class="right-section">
+            <!-- Background Boxes -->
+            <div class="background-box box1"></div> <!-- Top-right golden-yellow box -->
+            <div class="background-box box2"></div> <!-- Bottom-left light-gray box -->
+
+            <!-- Main Image -->
+            <img src="images/pose2.png" alt="Yoga Pose" class="main-image">
+
+            <!-- Transparent Box on top of the image -->
+            <div class="transparent-box"></div>
+        </div>
+    </div>
+
+    <script>
+        // Load the header.html into the placeholder div
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+    </script>
+
+    <script>
+        // Language change functionality remains the same
+        function changeLanguage(language) {
+            localStorage.setItem('selectedLanguage', language);
+            const workoutsText = document.getElementById('workouts-text');
+            const homeText = document.getElementById('home-text');
+            const loginText = document.getElementById('login-text');
+            const registerText = document.getElementById('register-text');
+
+            if (language === 'en') {
+                workoutsText.textContent = 'Workouts';
+                homeText.textContent = 'Home';
+                loginText.textContent = 'Log In';
+                registerText.textContent = 'Register';
+            } else if (language === 'he') {
+                workoutsText.textContent = 'אימונים';
+                homeText.textContent = 'דף הבית';
+                loginText.textContent = 'התחברות';
+                registerText.textContent = 'הירשם';
+            } else if (language === 'ar') {
+                workoutsText.textContent = 'تمارين';
+                homeText.textContent = 'الرئيسية';
+                loginText.textContent = 'تسجيل الدخول';
+                registerText.textContent = 'تسجيل';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const selectedLanguage = localStorage.getItem('selectedLanguage') || 'en';
+            document.getElementById('language-select').value = selectedLanguage;
+            changeLanguage(selectedLanguage);
+        });
+    </script>
+
+</body>
+</html>
