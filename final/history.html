@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise History</title>
+    <link rel="stylesheet" href="sidebar.css"> <!-- Link the sidebar CSS -->
+    <link rel="stylesheet" href="header.css"> <!-- Link the header CSS -->
+    <style>
+        /* History page specific styles */
+        .filter-container {
+            display: flex;
+            justify-content: flex-start; /* Align them next to each other */
+            align-items: center;
+            gap: 30px; /* Add space between the two elements */
+            margin-bottom: 10px;
+            padding-top: 20px;
+        }
+
+        .filter-container span {
+            cursor: pointer;
+            font-size: 16px;
+            color: #B2B2B2;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .filter-container span.active {
+            color: black;
+            font-weight: bold;
+        }
+
+        .filter-container span.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -2px; /* Adjusted for better alignment */
+            height: 4px;
+            width: 100%;
+            background-color: #D97B66;
+        }
+
+        /* Separator line */
+        hr {
+            border: none;
+            border-bottom: 2px solid #E0E0E0;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        /* The red line should be on top of the separator */
+        .colorful-line {
+            position: absolute;
+            height: 5px;
+            background-color: #D97B66;
+            width: 110px; /* Width adjusted to match the "All Exercises" width */
+            top: -4px; /* Position it directly on the separator line */
+        }
+
+        /* Table container */
+        .table-container {
+            background-color: #F5F5F5;
+            border-radius: 20px; /* Border radius for the table */
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            bottom: 20px; /* Stick it to the bottom of the page */
+            left: 0;
+            right: 0;
+        }
+
+        .pagination .page-number, .pagination .arrow {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 5px;
+            cursor: pointer;
+            border-radius: 4px;
+            background-color: #F5F5F5;
+            color: black;
+        }
+
+        .pagination .page-number.active {
+            background-color: #D97B66;
+            color: white;
+        }
+
+        .pagination .arrow {
+            background-color: transparent;
+            font-size: 20px;
+        }
+
+        /* Content area design */
+        .content {
+            margin-left: 17%; /* Ensure it clears the sidebar width */
+            width: 66%; /* As per your request */
+            background-color: #EBEDE9; /* Background color */
+            min-height: 90vh; /* Full height of the viewport */
+            padding: 20px;
+            box-sizing: border-box; /* Ensure padding doesn't affect width */
+            margin-top: 50px;
+            position: relative; /* For pagination to stick to the bottom */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Placeholder for Header -->
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <!-- Placeholder for Sidebar -->
+        <div id="sidebar-placeholder"></div>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <h1>History Exercises</h1>
+
+            <div class="filter-container">
+                <span class="active">All Exercises</span>
+                <span>Sort by Date</span>
+            </div>
+
+            <hr>
+            <div class="colorful-line"></div>
+
+            <div class="table-container">
+                <p>Table of History Items Will Appear Here</p>
+            </div>
+
+            <div class="pagination">
+                <span class="arrow">&laquo;</span>
+                <span class="page-number active">1</span>
+                <span class="page-number">2</span>
+                <span class="page-number">3</span>
+                <span class="arrow">&raquo;</span>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Use JavaScript to load the sidebar and header
+        function loadComponent(file, placeholderId) {
+            fetch(file)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(placeholderId).innerHTML = data;
+                })
+                .catch(error => console.log('Error loading component:', error));
+        }
+
+        // Load Sidebar and Header
+        loadComponent('sidebar.html', 'sidebar-placeholder');
+        loadComponent('header.html', 'header-placeholder');
+    </script>
+
+</body>
+</html>
