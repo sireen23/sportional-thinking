@@ -481,26 +481,6 @@
         "start_position": "standing",
         "repeat": 10,
         "joints": 2,
-        "organs": ["upper body part", "shoulder"],
-        "movements": ["extension", "extension"],
-        "contenttype": "picture",
-        "outcome": "16.png",
-        "info": "Its possible, but there are no exercises in this form"
-    },
-    {
-        "start_position": "standing",
-        "repeat": 10,
-        "joints": 2,
-        "organs": ["shoulder", "upper body part"],
-        "movements": ["extension", "extension"],
-        "contenttype": "picture",
-        "outcome": "16.png",
-        "info": "Its possible, but there are no exercises in this form"
-    },
-    {
-        "start_position": "standing",
-        "repeat": 10,
-        "joints": 2,
         "organs": ["knee", "pelvis"],
         "movements": ["flexion", "flexion"],
         "contenttype": "video",
@@ -706,17 +686,7 @@
         "organs": ["pelvis", "shoulder"],
         "movements": ["extension", "extension"],
         "contenttype": "picture",
-        "outcome": "23.png",
-        "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
-    },
-    {
-        "start_position": "standing",
-        "repeat": 10,
-        "joints": 2,
-        "organs": ["shoulder", "pelvis"],
-        "movements": ["extension", "extension"],
-        "contenttype": "picture",
-        "outcome": "23.png",
+        "outcome": "24.png",
         "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
     },
 
@@ -955,16 +925,15 @@
             "joints": 2,
             "organs": ["elbow", "shoulder"],
             "movements": ["flexion", "extension"],
-            "contenttype": "picture",
-            "outcome": "31.png",
-            "info": "Its possible, but there are no exercises in this form"
+            "outcome": "Not possible",
+            "info": "Shoulder's movement is not possible at this starting position"
         },
         {
             "start_position": "laying",
             "repeat": 10,
             "joints": 2,
             "organs": ["shoulder", "elbow"],
-            "movements": ["extension", "flexion"],
+            "movements": ["flexion", "flexion"],
             "contenttype": "picture",
             "outcome": "31.png",
             "info": "Its possible, but there are no exercises in this form"

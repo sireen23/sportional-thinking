@@ -1,0 +1,222 @@
+{
+    "1_joint": [
+        
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كوع",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "elbow_flexion.mp4",
+                "info": "العضلات المستهدفة: العضلة العضدية، العضلة العضدية الشعاعية، العضلة ذات الرأسين. الأخطاء الشائعة: عدم استخدام تثبيت الكتف، حركة الظهر"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "جزء علوي من الجسم",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "upper_body_flexion.mp4",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "جزء علوي من الجسم",
+                "movement": "تمديد",
+                "contenttype": "video",
+                "outcome": "upper_body_extension.mp4",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "ركبة",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "knee_flexion.mp4",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل، وهذا ممكن فقط بساق واحدة"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "حوض",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "pelvis_flexion.mp4",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل، وهذا ممكن فقط بساق واحدة"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "حوض",
+                "movement": "تمديد",
+                "contenttype": "video",
+                "outcome": "hip_extension.mp4",
+                "info": "العضلات المستهدفة: أوتار الركبة، العضلة الألوية الكبرى. الأخطاء الشائعة: حركة الظهر"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كتف",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "shoulder_flexion.mp4",
+                "info": "العضلات المستهدفة: العضلة الغرابية العضدية، الجزء الترقوي من العضلة الصدرية الكبرى، الدالية الأمامية. الأخطاء الشائعة: دوران الكتف الداخلي"
+            },
+            {
+                "start_position": "وقوف",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كتف",
+                "movement": "تمديد",
+                "contenttype": "image",
+                "outcome": "shoulder_extension.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+        
+            {
+                "start_position": "استلقاء",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كوع",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "elbow_flexion_lying.mp4",
+                "info": "العضلات المستهدفة: العضلة ذات الرأسين. الأخطاء الشائعة: عدم استخدام تثبيت الكتف، حركة الظهر"
+            },
+            {
+                "start_position": "استلقاء",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "جزء علوي من الجسم",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "upperBodyFlexion_lying.mp4",
+                "info": "العضلات المستهدفة: العضلة المائلة الخارجية والداخلية، العضلة المستقيمة البطنية. الأخطاء الشائعة: سحب الرقبة إلى الأمام."
+            },
+            {
+                "start_position": "استلقاء",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "حوض",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "pelvis_flexion_lying.mp4",
+                "info": "العضلات المستهدفة: العضلة المستقيمة البطنية، العضلة الحرقفية، العضلة القطنية الكبيرة. الأخطاء الشائعة: حركة العمود الفقري القطني."
+            },
+            {
+                "start_position": "استلقاء",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كتف",
+                "movement": "ثني",
+                "contenttype": "image",
+                "outcome": "shoulder_flexion_lyng.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+        
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كوع",
+                "movement": "ثني",
+                "contenttype": "video",
+                "outcome": "elbow_flexion_onFour.mp4",
+                "info": "العضلات المستهدفة: العضلة المستقيمة البطنية، العضلة المائلة الخارجية، العضلة المائلة الداخلية. الأخطاء الشائعة: انهيار الحوض"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "جزء علوي من الجسم",
+                "movement": "ثني",
+                "contenttype": "image",
+                "outcome": "41.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "جزء علوي من الجسم",
+                "movement": "تمديد",
+                "contenttype": "image",
+                "outcome": "40.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "ركبة",
+                "movement": "ثني",
+                "contenttype": "image",
+                "outcome": "42.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل، وهذا ممكن فقط بساق واحدة"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "حوض",
+                "movement": "تمديد",
+                "contenttype": "image",
+                "outcome": "43.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل، وهذا ممكن فقط بساق واحدة"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كتف",
+                "movement": "ثني",
+                "contenttype": "image",
+                "outcome": "44.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل"
+            },
+            {
+                "start_position": "وقوف على أربعة",
+                "repeat": 10,
+                "joint": 1,
+                "organ": "كتف",
+                "movement": "تمديد",
+                "contenttype": "image",
+                "outcome": "45.png",
+                "info": "من الممكن، لكن لا توجد تمارين بهذا الشكل، وهذا ممكن فقط بساق واحدة"
+            }
+        
+        
+    ],
+    "2_joints": [
+      {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
+        "organs": ["elbow", "upper body part"],
+        "movements": ["flexion", "flexion"],
+        "contenttype": "picture",
+        "outcome": "2_flexion.png",
+        "info": "Its possible, but there are no exercises in this form."
+      },
+      {
+        "start_position": "lying",
+        "repeat": 8,
+        "joints": 2,
+        "organs": ["hip", "knee"],
+        "movements": ["flexion", "extension"],
+        "contenttype": "video",
+        "outcome": "hip_knee_flexion_extension.mp4",
+        "info": "Target muscles: Glutes, Hamstrings, Quadriceps. Common mistakes: lack of core stabilization."
+      }
+    ]
+  }
+  
