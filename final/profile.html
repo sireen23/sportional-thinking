@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="sidebar.css">
+    
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden; /* Prevent horizontal scrolling */
+        }
+
+        #header-placeholder {
+            height: 60px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .content {
+            margin-left: 15%;
+            width: calc(100% - 15%);
+            background-color: #EBEDE9;
+            min-height: calc(100vh - 60px);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            margin-top: 60px;
+        }
+
+        .profile-card {
+            background-color: #F5F5F5;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: flex-start;
+            width: 85%;
+            height: 55vh;
+            padding-top: 40px;
+        }
+
+        .profile-icon-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-right: 40px;
+            width: 30%;
+            margin-top: 170px;
+            margin-left: 50px;
+        }
+
+        .profile-icon {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background-color: #D3D3D3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 100px;
+            color: #888;
+            margin-bottom: 5px;
+            border-radius: 15px;
+            border: 2px dashed #CCCCCC;
+            position: relative;
+
+        }
+
+        .profile-buttons {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .profile-buttons button {
+            flex: 1;
+            border: 3px dashed #CCCCCC;
+            padding: 10px;
+            margin: 0 4px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            color: #888;
+            background: none;
+        }
+
+        .profile-buttons button:hover {
+            background-color: #EFEFEF;
+            border-color: #BBBBBB;
+        }
+
+        .profile-details {
+            padding-left: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+
+        }
+
+        .profile-details input,
+        .profile-details .select-group,
+        .profile-details .actions {
+            width: 70%;
+            padding: 10px;
+            margin-bottom: 15px; /* Apply consistent bottom margin */
+            border-radius: 10px;
+            border: 2px solid #ccc;
+            font-size: 18px;
+            box-sizing: border-box; /* Ensure padding is included in width */
+            height: 49px;
+        }
+
+        .profile-details .select-group {
+            display: flex;
+            gap: 10px; /* Space between the two dropdowns */
+            padding: 0; /* Remove padding from the select group container */
+            border: none;
+        }
+
+        .profile-details .select-group select {
+            flex: 1;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid #ccc;
+            font-size: 18px;
+            
+        }
+
+        .profile-details .actions {
+            display: flex;
+            gap: 10px; /* Space between the Save and Cancel buttons */
+            margin-top: 10px; /* Smaller top margin for better spacing */
+            margin-bottom: 0; /* No additional bottom margin for buttons */
+            padding: 0;
+            border: none;
+            border-radius: 15px;
+        }
+
+        .profile-details .actions button {
+            flex: 1; /* Distribute the space evenly */
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .save-button {
+            background-color: #D97B66;
+            color: white;
+            border: none;
+        }
+
+        .cancel-button {
+            background-color: #FFFFFF;
+            color: #D97B66;
+            border: 2px solid #D97B66;
+        }
+
+        .save-button:hover {
+            background-color: #c86959;
+        }
+
+        .cancel-button:hover {
+            background-color: #F5F5F5;
+        }
+
+    </style>
+</head>
+<body data-page-key="profile">
+    <div id="header-placeholder"></div>
+    <div class="sidebar" id="sidebar-placeholder"></div>
+
+    <div class="content">
+        <div class="profile-card">
+            <div class="profile-icon-container">
+                <div class="profile-icon" id="user-icon">
+                    <img id="profile-image" src="" alt="Profile Icon" style="max-width: 100%; max-height: 100%; display: none;">
+                    <span id="initials" style="display: block;">A</span>
+                </div>
+                <div class="profile-buttons">
+                    <button id="upload-image-btn" data-key="UploadImage">Upload Image</button>
+                    <button id="choose-color-btn" data-key="AddIcon">Add Icon</button>
+                </div>
+                <!-- Hidden inputs for image and color selection -->
+                <input type="file" id="image-input" accept="image/*" style="display: none;">
+                <input type="color" id="color-input" style="display: none;">
+            </div>
+            
+            <div class="profile-details">
+                <input type="text" id="profile-name" placeholder="Full name" data-key="profileFullName">
+                <input type="email" id="profile-email" placeholder="Email" disabled >
+
+                <div class="select-group">
+                    <select id="profile-age-range" data-key="profileAgeRange">
+                        <option value="" disabled data-key="selectAgeRange">Select Age Range</option>
+                        <option value="14-17" data-key="age14to17">14-17</option>
+                        <option value="18-21" data-key="age18to21">18-21</option>
+                        <option value="22-30" data-key="age22to30">22-30</option>
+                        <option value="30-40" data-key="age30to40">30-40</option>
+                        <option value="40+" data-key="age40Plus">40+</option>
+                    </select>
+
+                    <select id="profile-gender" >
+                        <option value="" disabled >Select Gender</option>
+                        <option value="male" >Male</option>
+                        <option value="female" >Female</option>
+                        <option value="prefer_not_to_say" >Prefer not to answer</option>
+                    </select>
+                    
+                </div>
+                <input type="text" id="profile-phone" placeholder="Phone number">
+                <input type="password" id="profile-password" placeholder="New Password (leave empty to keep current)">
+                
+                <div class="actions">
+                    <button class="save-button" id="save-changes-btn" data-key="saveChanges">Save changes</button>
+                    <button class="cancel-button" id="cancel-btn" data-key="cancel">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+
+        // Load sidebar
+        fetch('sidebar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('sidebar-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Error loading sidebar:', error));
+
+    </script>
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="language-handler.js"></script>
+
+    <script type="module" src="sidebar.js"></script>
+    <script type="module" src="profile.js"></script>
+</body>
+</html>
