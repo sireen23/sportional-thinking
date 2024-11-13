@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercise Library</title>
     <link rel="stylesheet" href="header.css">
-
     <style>
-        html, body {
+        html,
+        body {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             height: 100%;
             width: 100%;
         }
-    
+
         .library-container {
             display: flex;
             min-height: 100vh;
         }
-    
+
         #header-placeholder {
             height: 60px;
             position: fixed;
@@ -27,7 +28,7 @@
             width: 100%;
             z-index: 1000;
         }
-    
+
         .sidebar {
             position: fixed;
             top: 60px;
@@ -39,39 +40,39 @@
             height: calc(100vh - 60px);
             overflow-y: auto;
         }
-    
+
         .sidebar h3 {
             margin-bottom: 0px;
             font-size: 18px;
         }
-    
+
         .separator {
             border-bottom: 2px solid #ccc;
             margin: 5px 0;
         }
-    
+
         .filter-group {
             margin-bottom: 15px;
             color: #127568;
         }
-    
+
         .filter-group h4 {
             color: black;
             margin-bottom: 10px;
         }
-    
+
         .filter-group label {
             display: block;
             margin: 5px 0;
             font-size: 16px;
         }
-    
+
         .filter-group input[type="radio"],
         .filter-group input[type="checkbox"] {
             margin-right: 10px;
             vertical-align: middle;
         }
-    
+
         .content {
             margin-left: 17%;
             width: 83%;
@@ -79,25 +80,29 @@
             padding: 20px 50px;
             background-color: #EBEDE9;
             margin-top: 60px;
-            min-height: calc(100vh - 60px); /* Maintain a minimum height for the content */
+            min-height: calc(100vh - 60px);
+            /* Maintain a minimum height for the content */
             display: flex;
             flex-direction: column;
         }
-    
+
         .content p {
             color: #127568;
+            /* margin-top: 10px; */
         }
-    
+
         .card-container {
             flex-grow: 1;
             display: flex;
             flex-wrap: wrap;
             justify-content: flex-start;
             gap: 40px;
-            align-items: flex-start; /* Align cards to the top */
-            min-height: 400px; /* Set a minimum height for the container */
+            align-items: flex-start;
+            /* Align cards to the top */
+            min-height: 400px;
+            /* Set a minimum height for the container */
         }
-    
+
         .exercise-card {
             width: 27%;
             background-color: #B2C4B8;
@@ -108,12 +113,12 @@
             position: relative;
             padding: 10px;
         }
-    
+
         .exercise-card:hover {
             transform: scale(1.02);
             transition: transform 0.3s;
         }
-    
+
         .top-section {
             width: 100%;
             height: 180px;
@@ -122,13 +127,14 @@
             align-items: center;
             background-color: #B2C4B8;
         }
-    
-        .top-section img, .top-section video {
+
+        .top-section img,
+        .top-section video {
             max-width: 100%;
             max-height: 100%;
             border-radius: 8px;
         }
-    
+
         .bottom-section {
             padding: 10px 5px;
             background-color: #B2C4B8;
@@ -136,17 +142,17 @@
             flex-direction: column;
             gap: 8px;
         }
-    
+
         .bottom-section p {
             margin: 0;
             font-size: 14px;
             color: #333;
         }
-    
+
         .bottom-section p span {
             font-weight: bold;
         }
-    
+
         .card-icons {
             position: absolute;
             bottom: 10px;
@@ -154,18 +160,18 @@
             display: flex;
             gap: 15px;
         }
-    
+
         .card-icons img {
             width: 20px;
             height: 20px;
             cursor: pointer;
         }
-    
+
         .pagination {
             text-align: center;
             margin-top: 60px;
         }
-    
+
         .pagination button {
             padding: 8px 16px;
             margin: 0 5px;
@@ -176,12 +182,12 @@
             border: none;
             border-radius: 4px;
         }
-    
+
         .pagination button:disabled {
             background-color: #ccc;
             cursor: not-allowed;
         }
-    
+
         #filter-button {
             width: 80%;
             padding: 10px;
@@ -196,82 +202,126 @@
             margin-left: auto;
             margin-right: auto;
         }
-    
+
         #filter-button.enabled {
             cursor: pointer;
             background-color: #127568;
         }
+
+        /* Example styles for RTL adjustment */
+        .rtl .sidebar {
+            text-align: right;
+            /* Align text to the right */
+        }
+
+        .rtl .content {
+            text-align: right;
+            /* Align content text to the right */
+        }
+
+        /* Default LTR positioning */
+        .sidebar {
+            float: left;
+            /* Default position on the left */
+        }
+
+        /* RTL positioning */
+        .rtl .sidebar {
+            float: right;
+            /* Move the sidebar to the right */
+        }
     </style>
-    
+
+
 </head>
-<body>
+
+<body data-page-key="library">
     <div id="header-placeholder"></div>
 
     <div class="library-container">
         <!-- Left Sidebar -->
         <div class="sidebar">
-            <h3>Filtering</h3>
+            <h3 data-key="filtering">Filtering</h3>
             <div class="separator"></div>
-            
+
             <!-- Body Position Filter -->
             <div class="filter-group">
-                <h4>Body Position</h4>
-                <label><input type="checkbox" name="position" value="standing">Standing</label>
-                <label><input type="checkbox" name="position" value="laying">Laying</label>
-                <label><input type="checkbox" name="position" value="standing on four">Standing on Four</label>
+                <h4 data-key="bodyPosition">Body Position</h4>
+                <label><input type="checkbox" name="position" value="standing"><span
+                        data-key="standing">Standing</span></label>
+                <label><input type="checkbox" name="position" value="laying"><span
+                        data-key="laying">Laying</span></label>
+                <label><input type="checkbox" name="position" value="standing on four"><span
+                        data-key="standingOnFour">Standing on Four</span></label>
             </div>
-
 
             <div class="separator"></div>
 
             <!-- Number of Joints Filter -->
             <div class="filter-group">
-                <h4>Number of Joints</h4>
-                <label><input type="radio" name="joints" value="1-joint">1 Joint</label>
-                <label><input type="radio" name="joints" value="2-joints">2 Joints</label>
-                <label><input type="radio" name="joints" value="all" checked>All</label> <!-- Option to show all exercises -->
+                <h4 data-key="numberOfJoints">Number of Joints</h4>
+                <label><input type="radio" name="joints" value="1_joint"><span data-key="oneJoint">1
+                        Joint</span></label>
+                <label><input type="radio" name="joints" value="2_joints"><span data-key="twoJoints">2
+                        Joints</span></label>
+                <label><input type="radio" name="joints" value="all" checked><span
+                        data-key="allJoints">All</span></label>
             </div>
-
 
             <div class="separator"></div>
 
             <!-- Organs Filter -->
             <div class="filter-group">
-                <h4>Organs</h4>
-                <label><input type="checkbox" name="organs" value="knee">Knee</label>
-                <label><input type="checkbox" name="organs" value="elbow">Elbow</label>
-                <label><input type="checkbox" name="organs" value="pelvis">Pelvis</label>
-                <label><input type="checkbox" name="organs" value="upper-body">Upper Body Part</label>
-                <label><input type="checkbox" name="organs" value="shoulder">Shoulder</label>
+                <h4 data-key="organs">Organs</h4>
+                <label><input type="checkbox" name="organs" value="knee"><span data-key="knee">knee</span></label>
+                <label><input type="checkbox" name="organs" value="elbow"><span data-key="elbow">Elbow</span></label>
+                <label><input type="checkbox" name="organs" value="pelvis"><span data-key="pelvis">Pelvis</span></label>
+                <label><input type="checkbox" name="organs" value="upper body part"><span data-key="upperBodyPart">Upper
+                        Body
+                        Part</span></label>
+                <label><input type="checkbox" name="organs" value="shoulder"><span
+                        data-key="shoulder">Shoulder</span></label>
             </div>
 
             <div class="separator"></div>
 
             <!-- Movements Filter -->
             <div class="filter-group">
-                <h4>Movements</h4>
-                <label><input type="checkbox" name="movements" value="flexion">Flexion</label>
-                <label><input type="checkbox" name="movements" value="extension">Extension</label>
+                <h4 data-key="movements">Movements</h4>
+                <label><input type="checkbox" name="movements" value="flexion"><span
+                        data-key="flexion">Flexion</span></label>
+                <label><input type="checkbox" name="movements" value="extension"><span
+                        data-key="extension">Extension</span></label>
             </div>
-
-            
         </div>
 
         <!-- Right Section (Content + Cards) -->
         <div class="content">
-            <h1>Exercise Library</h1>
-            <p>Find exercises that fit your workout goals and customize them to your needs.</p>
-            
+            <h1 data-key="exerciseLibraryHeader">Exercise Library</h1>
+            <p data-key="exerciseLibraryDescription">Find exercises that fit your workout goals and customize them to
+                your needs.</p>
+
             <!-- Card Container -->
             <div class="card-container" id="exercise-cards">
                 <!-- Cards will be inserted here dynamically -->
             </div>
-            
+
             <!-- Pagination Controls -->
             <div class="pagination" id="pagination-controls"></div>
         </div>
     </div>
-    <script src="library.js"></script>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="language-handler.js"></script>
+
+    <script type="module" src="library.js"></script>
+
+
+
+
+
 
 </body>
+
 </html>
