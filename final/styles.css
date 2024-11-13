@@ -16,6 +16,16 @@ body{
     height: 100vh;
 }
 
+#header-placeholder {
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+  }
+
+
+
 .container{
     background-color: #fff;
     border-radius: 30px;
