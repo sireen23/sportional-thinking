@@ -1,0 +1,69 @@
+<!-- puzzle.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bucket Pouring Animation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #f0f0f0;
+    }
+    .container {
+      position: relative;
+      height: 300px;
+      display: flex;
+      align-items: flex-end;
+    }
+    .pouring-bucket {
+      width: 70px;
+      height: auto;
+      position: absolute;
+      left: 0;
+      top: 190px;
+      transform-origin: top right;
+      transition: transform 1s ease-in-out, left 1s ease-in-out;
+    }
+    .bucket-container {
+      display: flex;
+      gap: 10px;
+      margin-left: 150px;
+    }
+    .bucket {
+      width: 70px;
+      height: auto;
+      transition: transform 0.3s ease-in-out;
+      z-index: 2;
+    }
+    .water-stream {
+      width: 10px;
+      height: 0;
+      background: #8CABB9;
+      position: absolute;
+      left: 30px;
+      top: 190px;
+      opacity: 0;
+      transition: height 1s, opacity 0.5s;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+<div class="container" style="margin-top: 0 !important; padding-top: 0 !important;">
+    <img src="images/bucket.png" alt="Pouring Bucket" class="pouring-bucket" id="pouring-bucket">
+    <div class="bucket-container">
+      <img src="images/bucket1.png" alt="Bucket 1" class="bucket" id="bucket1">
+      <img src="images/bucket1.png" alt="Bucket 2" class="bucket" id="bucket2">
+      <img src="images/bucket1.png" alt="Bucket 3" class="bucket" id="bucket3">
+      <img src="images/bucket1.png" alt="Bucket 4" class="bucket" id="bucket4">
+    </div>
+    <div class="water-stream" id="water-stream"></div>
+  </div>
+</body>
+</html>
