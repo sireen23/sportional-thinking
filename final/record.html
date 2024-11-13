@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Record and Compare</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #E2E2E2;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            background-color: #E2E2E2;
+            border-radius: 20px;
+            margin: 30px;
+            display: flex;
+            width: calc(100% - 60px);
+            height: calc(100% - 60px);
+            overflow: hidden;
+        }
+
+        .media-side {
+            flex: 0 0 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            background-color: black;
+            border-radius: 10px;
+        }
+
+        .record-side {
+            flex: 0 0 60%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .record-screen {
+            background-color: #6F6F6F;
+            flex-grow: 1;
+            width: 90%;
+            margin-bottom: -10px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .bottom-controls {
+            background-color: black;
+            width: 90%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 0;
+            border-radius: 0 0 10px 10px;
+            height: 10%;
+        }
+
+        .bottom-controls .title {
+            color: white;
+            cursor: pointer;
+            padding: 5px 15px;
+            transition: color 0.3s;
+        }
+
+        .bottom-controls .title.active {
+            color: red;
+        }
+
+        .record-button {
+            width: 50px;
+            height: 50px;
+            background-color: #B3B3B3;
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .record-button-inner {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: transparent;
+            border: 3px solid black;
+        }
+
+        .record-button-active {
+            background-color: red;
+            border: red;
+        }
+
+        .record-button-camera {
+            width: 30px;
+            height: 30px;
+            background-image: url('images/camera.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 50%;
+        }
+
+        .timer-container {
+            position: absolute;
+            /* Keep absolute positioning */
+            top: 10px;
+            /* Set distance from the top */
+            left: 50%;
+            /* Center horizontally */
+            transform: translateX(-50%);
+            /* Adjust for centering */
+            background-color: rgba(255, 0, 0, 0.8);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            visibility: hidden;
+            /* Hide initially */
+        }
+
+
+        .red-circle {
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="media-side" id="mediaSide">
+            <!-- Image or Video from previous page will be displayed here -->
+        </div>
+        <div class="record-side">
+            <div class="record-screen">
+                <!-- Placeholder for camera view -->
+            </div>
+            <div class="timer-container" id="timerContainer">
+                <div class="red-circle"></div>
+                <span>REC</span>
+                <span id="timer">00:00</span>
+            </div>
+            <div class="bottom-controls">
+                <span class="title active" id="videoTitle">Video</span>
+                <div class="record-button" id="recordButton">
+                    <div class="record-button-inner"></div>
+                </div>
+                <span class="title" id="imageTitle">Image</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let mediaRecorder;
+        let recordedChunks = [];
+        let stream;
+        const videoTitle = document.getElementById('videoTitle');
+        const imageTitle = document.getElementById('imageTitle');
+        const recordButton = document.getElementById('recordButton');
+        const recordScreen = document.querySelector('.record-screen');
+        const timerContainer = document.getElementById('timerContainer');
+        const timerElement = document.getElementById('timer');
+        let isRecording = false;
+        let isCameraActive = false;
+        let timerInterval;
+
+        // Reset the camera and stream state
+        function resetStream() {
+            if (stream) {
+                stream.getTracks().forEach(track => track.stop());
+            }
+            isCameraActive = false;
+            recordScreen.innerHTML = ''; // Clear the display area
+        }
+
+        // Display the camera view
+        async function displayCamera() {
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ video: true });
+                const video = document.createElement('video');
+                video.srcObject = stream;
+                video.autoplay = true;
+                video.style.width = '100%';
+                video.style.height = 'auto';
+                video.style.borderRadius = '10px';
+                recordScreen.innerHTML = ''; // Clear previous content
+                recordScreen.appendChild(video);
+                isCameraActive = true;
+            } catch (err) {
+                console.error('Error accessing the camera:', err);
+                recordScreen.innerHTML = '<p>Camera access denied or not available.</p>';
+            }
+        }
+
+        // Start the timer
+        function startTimer() {
+            let seconds = 0;
+            stopTimer(); // Ensure any existing timer is stopped
+            timerContainer.style.visibility = 'visible'; // Show the timer
+            timerInterval = setInterval(() => {
+                seconds++;
+                const minutes = Math.floor(seconds / 60).toString().padStart(2, '0');
+                const remainingSeconds = (seconds % 60).toString().padStart(2, '0');
+                timerElement.innerText = `${minutes}:${remainingSeconds}`;
+            }, 1000);
+        }
+
+        // Stop the timer
+        function stopTimer() {
+            clearInterval(timerInterval);
+            timerElement.innerText = '00:00';
+            timerContainer.style.visibility = 'hidden'; // Hide the timer
+        }
+
+        // Start video recording
+        async function startRecording() {
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ video: true });
+                const video = document.createElement('video');
+                video.srcObject = stream;
+                video.autoplay = true;
+                video.style.width = '100%';
+                video.style.height = 'auto';
+                video.style.borderRadius = '10px';
+                recordScreen.innerHTML = '';
+                recordScreen.appendChild(video);
+
+                startTimer();
+                mediaRecorder = new MediaRecorder(stream);
+                recordedChunks = []; // Clear any previous chunks
+                mediaRecorder.ondataavailable = (e) => {
+                    if (e.data.size > 0) {
+                        recordedChunks.push(e.data);
+                    }
+                };
+                mediaRecorder.onstop = () => {
+                    const recordedVideo = document.createElement('video');
+                    recordedVideo.controls = true;
+                    const blob = new Blob(recordedChunks, { type: 'video/webm' });
+                    recordedVideo.src = URL.createObjectURL(blob);
+                    recordScreen.innerHTML = '';
+                    recordScreen.appendChild(recordedVideo);
+                    stopTimer();
+                };
+                mediaRecorder.start();
+            } catch (err) {
+                console.error('Error accessing the camera for recording:', err);
+                recordScreen.innerHTML = '<p>Camera access denied or not available.</p>';
+            }
+        }
+
+        // Stop video recording
+        function stopRecording() {
+            if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+                mediaRecorder.stop();
+                stream.getTracks().forEach(track => track.stop());
+            }
+        }
+
+        // Handle switching between modes
+        videoTitle.addEventListener('click', function () {
+            resetStream(); // Stop any existing stream
+            videoTitle.classList.add('active');
+            imageTitle.classList.remove('active');
+            displayCamera(); // Display the camera
+            recordButton.innerHTML = '<div class="record-button-inner"></div>';
+        });
+
+        imageTitle.addEventListener('click', function () {
+            resetStream(); // Stop any existing stream
+            imageTitle.classList.add('active');
+            videoTitle.classList.remove('active');
+            displayCamera(); // Display the camera
+            recordButton.innerHTML = '<div class="record-button-camera"></div>';
+        });
+
+        // Handle recording or capturing
+        recordButton.addEventListener('click', function () {
+            if (videoTitle.classList.contains('active')) {
+                if (!isRecording) {
+                    isRecording = true;
+                    recordButton.querySelector('.record-button-inner').classList.add('record-button-active');
+                    startRecording();
+                } else {
+                    isRecording = false;
+                    recordButton.querySelector('.record-button-inner').classList.remove('record-button-active');
+                    stopRecording();
+                }
+            } else if (imageTitle.classList.contains('active')) {
+                const canvas = document.createElement('canvas');
+                const context = canvas.getContext('2d');
+                const videoElement = recordScreen.querySelector('video');
+                if (videoElement) {
+                    canvas.width = videoElement.videoWidth;
+                    canvas.height = videoElement.videoHeight;
+                    context.drawImage(videoElement, 0, 0, canvas.width, canvas.height);
+                    const image = document.createElement('img');
+                    image.src = canvas.toDataURL('image/png');
+                    image.style.width = '100%';
+                    image.style.height = 'auto';
+                    image.style.borderRadius = '10px';
+                    recordScreen.innerHTML = '';
+                    recordScreen.appendChild(image);
+                    stream.getTracks().forEach(track => track.stop());
+                    isCameraActive = false;
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
