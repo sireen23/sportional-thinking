@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,60 @@
     <link rel="stylesheet" href="sidebar.css"> <!-- Link the sidebar CSS -->
     <link rel="stylesheet" href="header.css"> <!-- Link the header CSS -->
     <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            width: 100%;
+        }
+
+        /* Container for the header placeholder */
+        #header-placeholder {
+            height: 60px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        /* Sidebar */
+        /* .sidebar {
+            position: fixed;
+            top: 60px; 
+            left: 0;
+            width: 17%;
+            background-color: #E0E0E0;
+            padding: 15px 40px;
+            box-sizing: border-box;
+            height: calc(100vh - 60px);
+            overflow-y: auto;
+        } */
+
         /* History page specific styles */
+        .content {
+            margin-left: 17%;
+            /* Ensure it clears the sidebar width */
+            width: 66%;
+            /* Content width */
+            background-color: #EBEDE9;
+            /* Background color */
+            min-height: 100vh;
+            /* Adjusted height to 100vh minus the 50px margin */
+            padding: 20px;
+            box-sizing: border-box;
+            /* Ensure padding doesn't affect width */
+            position: relative;
+            /* For pagination to stick to the bottom */
+            padding-top: 60px;
+        }
+
         .filter-container {
             display: flex;
-            justify-content: flex-start; /* Align them next to each other */
+            justify-content: flex-start;
             align-items: center;
-            gap: 30px; /* Add space between the two elements */
+            gap: 30px;
             margin-bottom: 10px;
             padding-top: 20px;
         }
@@ -34,13 +83,12 @@
             content: '';
             position: absolute;
             left: 0;
-            bottom: -2px; /* Adjusted for better alignment */
+            bottom: -2px;
             height: 4px;
             width: 100%;
             background-color: #D97B66;
         }
 
-        /* Separator line */
         hr {
             border: none;
             border-bottom: 2px solid #E0E0E0;
@@ -48,46 +96,26 @@
             position: relative;
         }
 
-        /* The red line should be on top of the separator */
-        .colorful-line {
-            position: absolute;
-            height: 5px;
-            background-color: #D97B66;
-            width: 110px; /* Width adjusted to match the "All Exercises" width */
-            top: -4px; /* Position it directly on the separator line */
-        }
-
-        /* Table container */
         .table-container {
             background-color: #F5F5F5;
-            border-radius: 20px; /* Border radius for the table */
+            border-radius: 20px;
             padding: 20px;
+            height: 60%;
             margin-bottom: 40px;
         }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        table td, table th {
-            padding: 12px;
-            text-align: left;
-            border-bottom: 1px solid #ddd;
-        }
-
-        /* Pagination */
         .pagination {
             display: flex;
             justify-content: center;
             align-items: center;
             position: absolute;
-            bottom: 20px; /* Stick it to the bottom of the page */
+            bottom: 20px;
             left: 0;
             right: 0;
         }
 
-        .pagination .page-number, .pagination .arrow {
+        .pagination .page-number,
+        .pagination .arrow {
             width: 30px;
             height: 30px;
             display: flex;
@@ -110,69 +138,170 @@
             font-size: 20px;
         }
 
-        /* Content area design */
-        .content {
-            margin-left: 17%; /* Ensure it clears the sidebar width */
-            width: 66%; /* As per your request */
-            background-color: #EBEDE9; /* Background color */
-            min-height: 90vh; /* Full height of the viewport */
+        /* Right Sidebar (Details) */
+        .details-sidebar {
+            width: 17%;
+            background-color: #F5F5F5;
+            color: #B2B2B2;
+            position: fixed;
+            right: 0;
+            top: 40px;
+            /* Align with the top of the viewport */
+            height: 100vh;
             padding: 20px;
-            box-sizing: border-box; /* Ensure padding doesn't affect width */
-            margin-top: 50px;
-            position: relative; /* For pagination to stick to the bottom */
+            box-sizing: border-box;
         }
+
+        .details-sidebar h2 {
+            color: #B2B2B2;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: left;
+            text-align: center;
+
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Style for details content */
+        .details-sidebar .details-content {
+            color: black;
+            /* Make details text black */
+        }
+
+        .details-sidebar .details-content p {
+            margin: 0;
+            padding: 5px 0;
+            /* Space between each item */
+            line-height: 1.5;
+        }
+
+        .details-sidebar .details-content hr {
+            border: none;
+            border-top: 1px solid #ddd;
+            /* Light border between items */
+            margin: 5px 0;
+            /* Space around the line */
+        }
+
+        /* Table row hover effect */
+        /* #exercise-history-table tbody tr {
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        } */
+
+        #exercise-history-table tbody tr:hover {
+            /* transform: translateY(-2px);  */
+            background-color: #E7B8AD;
+            /* Change background color on hover */
+            cursor: pointer;
+            /* Show pointer cursor */
+        }
+
+        /* Selected row style */
+        #exercise-history-table tbody tr.selected {
+            background-color: #E7B8AD !important;
+            /* Keep the hover color when selected */
+        }
+
+        .table-container.rtl {
+            direction: rtl;
+            text-align: right;
+        }
+        .details-rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+.details-ltr {
+    direction: ltr;
+    text-align: left;
+}
+
+
     </style>
 </head>
-<body>
 
+<body data-page-key="history">
     <!-- Placeholder for Header -->
     <div id="header-placeholder"></div>
 
     <div class="container">
         <!-- Placeholder for Sidebar -->
-        <div id="sidebar-placeholder"></div>
+        <div id="sidebar-placeholder" class="sidebar"></div>
 
         <!-- Main Content Area -->
         <main class="content">
-            <h1>History Exercises</h1>
+            <h1 data-key="historyExercisesTitle">History Exercises</h1>
 
             <div class="filter-container">
-                <span class="active">All Exercises</span>
-                <span>Sort by Date</span>
+                <span class="active" id="all-exercises" data-key="allExercisesFilter">All Exercises</span>
+                <!-- <span id="sort-by-date" data-key="sortByDateFilter">Sort by Date</span> -->
             </div>
 
             <hr>
-            <div class="colorful-line"></div>
 
             <div class="table-container">
-                <p>Table of History Items Will Appear Here</p>
+                <table id="exercise-history-table" style="width:100%; border-collapse: collapse;">
+                    <thead>
+                        <tr>
+                            <th data-key="initialPosition">Initial Position</th>
+                            <th data-key="joints">Joints</th>
+                            <th data-key="organs">Organs</th>
+                            <th data-key="movements">Movements</th>
+                            <th data-key="date">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Exercise history items will be inserted here dynamically -->
+                    </tbody>
+                </table>
             </div>
 
-            <div class="pagination">
-                <span class="arrow">&laquo;</span>
-                <span class="page-number active">1</span>
-                <span class="page-number">2</span>
-                <span class="page-number">3</span>
-                <span class="arrow">&raquo;</span>
-            </div>
+            <div class="pagination"></div>
         </main>
+
+        <!-- Right Sidebar (Details) -->
+        <aside class="details-sidebar">
+            <h2 data-key="detailsTitle">Details</h2>
+            <!-- Placeholder for future details -->
+        </aside>
     </div>
 
     <script>
-        // Use JavaScript to load the sidebar and header
-        function loadComponent(file, placeholderId) {
-            fetch(file)
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById(placeholderId).innerHTML = data;
-                })
-                .catch(error => console.log('Error loading component:', error));
-        }
+       
 
-        // Load Sidebar and Header
-        loadComponent('sidebar.html', 'sidebar-placeholder');
-        loadComponent('header.html', 'header-placeholder');
+        // Load sidebar content and apply translations
+        fetch('sidebar.html')
+            .then(response => response.text())
+            .then(data => {
+                const sidebarContainer = document.getElementById('sidebar-placeholder');
+                if (sidebarContainer) {
+                    sidebarContainer.innerHTML = data;
+                    const savedLanguage = localStorage.getItem('language') || 'en';
+                }
+            })
+            .catch(error => console.error('Error loading sidebar:', error));
+
     </script>
 
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="history.js"></script> <!-- If it's a part of your page -->
+    <script type="module" src="language-handler.js"></script> <!-- Last to apply translations -->
+
+    <script type="module" src="sidebar.js"></script>
+
 </body>
+
 </html>
