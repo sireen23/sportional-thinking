@@ -9,7 +9,6 @@
 
 body{
     background-color: #EBEDE9;
-    
     display: flex;
     align-items: center;
     justify-content: center;
@@ -26,7 +25,8 @@ body{
     width:65%;
     height: 70%;
     max-width: 100%;
-    min-height: 480px;
+    min-height: 600px;
+    margin-top: 65px;
 }
 
 .container p{
@@ -102,14 +102,14 @@ body{
 .input-container {
     position: relative;
     width: 100%;
-    margin: 8px 0;
+    margin: 4px 0;
 }
 
 .input-container input {
     padding-left: 45px !important; /* Ensure padding is applied */
     background-color: #eee;
     border: none;
-    margin: 8px 0;
+    margin: 4px 0;
     padding: 10px 15px;
     font-size: 13px;
     border-radius: 8px;
@@ -254,3 +254,77 @@ body{
 .container.active .toggle-right{
     transform: translateX(200%);
 }
+
+/* Styling the select dropdowns (comboboxes) */
+.input-container select {
+    background-color: #eee; /* Same background as input fields */
+    border: none;
+    margin: 4px 0;
+    padding: 12px 45px; /* Padding to match other inputs */
+    font-size: 13px; /* Same font size */
+    border-radius: 8px; /* Rounded corners */
+    width: 100%;
+    outline: none;
+    appearance: none; /* Remove default dropdown arrow */
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition for focus */
+}
+
+/* Dropdown focus state (same as input fields) */
+.input-container select:focus {
+    border: 1px solid #127568;
+    background-color: #fff; /* Change to white on focus */
+}
+
+/* Styling for icons (same as input fields) */
+.input-container i {
+    position: absolute;
+    top: 50%;
+    left: 10px; /* Align with input text */
+    transform: translateY(-50%);
+    color: #666;
+}
+
+/* Optional: Custom arrow for dropdown */
+.input-container select::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #666; /* Custom arrow color */
+    transform: translateY(-50%);
+}
+
+/* Additional padding for the icons */
+.input-container select {
+    padding-left: 45px; /* Match the icon spacing for select */
+}
+
+/* Option styling (optional) */
+.input-container select option {
+    color: #333;
+    background-color: #fff;
+    padding: 10px; /* Space inside dropdown items */
+    font-size: 13px;
+}
+
+.input-container input[type="tel"] {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 13px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    outline: none;
+    background-color: #fff;
+    padding-left: 100px !important;
+}
+
+.input-container .iti {
+    width: 100%;
+}
+
+

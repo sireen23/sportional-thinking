@@ -1,81 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sportional Thinking</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style1.css"> <!-- Link to the external CSS file -->
-    <link rel="stylesheet" href="header.css"> <!-- Link to the header-specific CSS file -->
-</head>
-<body>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        :root {
+            font-size: 16px;
+        }
 
-    <!-- Empty container where header.html will be loaded -->
+        body, html {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            width: 100%;
+            height: 100%;
+            background-color: #e0e0e0;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            height: 80vh;
+            margin: 5vh;
+            background-color: #F6F6F6;
+            overflow: hidden;
+            border-radius: 2vh;
+        }
+
+        .left-section {
+            width: 50%;
+            padding: 4vh 3vw;
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 1.25rem;
+            margin-top: 6rem;
+
+        }
+
+        .secondary-title {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+
+        .text-container {
+            display: flex;
+            gap: 1vw;
+            background-color: white;
+            border-radius: 1.25rem;
+            height: auto;
+            padding: 1vh 1vw;
+        }
+
+        .text-box {
+            padding: 1.5vh 3vw;
+            border-radius: 0.625rem;
+            background-color: #ED9599;
+            color: #fff;
+            font-size: 0.875rem;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .right-section {
+            position: relative;
+            width: 85%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .circle {
+            position: absolute;
+            border: 0.3125rem dashed #ccc;
+            border-radius: 50%;
+        }
+
+        .outer-circle {
+            width: 70%;
+            height: 70%;
+            margin-bottom: 5vh;
+        }
+
+        .inner-circle {
+            width: 60%;
+            height: 60%;
+            margin-bottom: 5vh;
+        }
+
+        .blur-circle {
+            position: absolute;
+            width: 50%;
+            height: 50%;
+            border-radius: 50%;
+            background: #ED9599;
+            filter: blur(1.25rem);
+            margin-bottom: 5vh;
+        }
+
+        .main-image {
+            position: relative;
+            width: 100%;
+            z-index: 2;
+            margin-bottom: 3vh;
+            filter: drop-shadow(1.875rem 1.875rem 2.8125rem rgba(0, 0, 0, 0.851));
+        }
+
+        .overlay-image {
+            position: absolute;
+            bottom: 15vh;
+            left: 8vw;
+            width: 10vw;
+            height: auto;
+            z-index: 3;
+            filter: drop-shadow(1.875rem 1.875rem 2.8125rem rgba(0, 0, 0, 0.851));
+        }
+
+        .text-container .text-box:nth-child(1),
+        .text-container .text-box:nth-child(2) {
+            background-color: #FFFFFF;
+            color: #000;
+        }
+    </style>
+</head>
+
+<body data-page-key="index">
     <div id="header-placeholder"></div>
 
-    <div class="container">
-        <!-- Left section: Main and Secondary Titles -->
+    <!-- Main content that will change direction based on selected language -->
+    <div id="main-content" class="container">
         <div class="left-section">
-            <h1 class="main-title">Best solution And Grow Your Business Easier Than Ever</h1>
-            <p class="secondary-title">Hello world, new mission detected, and we are trying to solve it as fast as we could. We want our customers to be happy so we can get excellent grade!</p>
+            <h1 class="main-title" data-key="mainTitle">Transform Your Training Journey with Insightful Movement</h1>
+            <p class="secondary-title" data-key="secondaryTitle">Experience a new way of mastering Training tasks by understanding every muscle movement and enhancing your learning with cutting-edge visual modeling and personalized feedback.</p>
+            <div class="text-container">
+                <div class="text-box" data-key="textBox1">Start Your Training Analysis</div>
+                <div class="text-box" data-key="textBox2">Explore Muscle Movements</div>
+                <div class="text-box" data-key="textBox3">Build Custom Tasks</div>
+            </div>
         </div>
 
-        <!-- Right section: Image, Transparent Box, and Background Boxes -->
         <div class="right-section">
-            <!-- Background Boxes -->
-            <div class="background-box box1"></div> <!-- Top-right golden-yellow box -->
-            <div class="background-box box2"></div> <!-- Bottom-left light-gray box -->
-
-            <!-- Main Image -->
-            <img src="images/pose2.png" alt="Yoga Pose" class="main-image">
-
-            <!-- Transparent Box on top of the image -->
-            <div class="transparent-box"></div>
+            <div class="circle outer-circle"></div>
+            <div class="circle inner-circle"></div>
+            <div class="blur-circle"></div>
+            <img src="images/strech.png" alt="Yoga Pose" class="main-image">
+            <img src="images/dumbbell.png" alt="Overlay Image" class="overlay-image">
         </div>
     </div>
 
-    <script>
-        // Load the header.html into the placeholder div
-        fetch('header.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('header-placeholder').innerHTML = data;
-            });
-    </script>
-
-    <script>
-        // Language change functionality remains the same
-        function changeLanguage(language) {
-            localStorage.setItem('selectedLanguage', language);
-            const workoutsText = document.getElementById('workouts-text');
-            const homeText = document.getElementById('home-text');
-            const loginText = document.getElementById('login-text');
-            const registerText = document.getElementById('register-text');
-
-            if (language === 'en') {
-                workoutsText.textContent = 'Workouts';
-                homeText.textContent = 'Home';
-                loginText.textContent = 'Log In';
-                registerText.textContent = 'Register';
-            } else if (language === 'he') {
-                workoutsText.textContent = 'אימונים';
-                homeText.textContent = 'דף הבית';
-                loginText.textContent = 'התחברות';
-                registerText.textContent = 'הירשם';
-            } else if (language === 'ar') {
-                workoutsText.textContent = 'تمارين';
-                homeText.textContent = 'الرئيسية';
-                loginText.textContent = 'تسجيل الدخول';
-                registerText.textContent = 'تسجيل';
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const selectedLanguage = localStorage.getItem('selectedLanguage') || 'en';
-            document.getElementById('language-select').value = selectedLanguage;
-            changeLanguage(selectedLanguage);
-        });
-    </script>
-
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="language-handler.js"></script>
+    
 </body>
+
 </html>
