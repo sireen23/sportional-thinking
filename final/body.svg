@@ -1,0 +1,35 @@
+<svg width="200" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400">
+    <!-- Head -->
+    <circle cx="100" cy="50" r="15" fill="none" stroke="#666" stroke-width="2"/>
+    
+    <!-- Shoulders -->
+    <path id="shoulders" d="M70,80 C50,80, 50,100, 60,110 Q100,120 140,110 C150,100, 150,80, 130,80 Z"
+          fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Chest -->
+    <path id="chest" d="M80,110 Q100,130 120,110 Q100,100 80,110 Z" fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Abs -->
+    <path id="abs" d="M95,130 L105,130 Q105,170 95,170 Z M95,140 L105,140 M95,150 L105,150 
+                      M95,160 L105,160 M95,170 L105,170" fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Arms -->
+    <path id="left-arm" d="M60,110 C50,140, 50,160, 60,190" fill="none" stroke="#666" stroke-width="2"/>
+    <path id="right-arm" d="M140,110 C150,140, 150,160, 140,190" fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Thighs -->
+    <path id="left-thigh" d="M85,190 Q70,250 85,280" fill="none" stroke="#666" stroke-width="2"/>
+    <path id="right-thigh" d="M115,190 Q130,250 115,280" fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Lower legs -->
+    <path id="left-leg" d="M85,280 Q80,320 85,350" fill="none" stroke="#666" stroke-width="2"/>
+    <path id="right-leg" d="M115,280 Q120,320 115,350" fill="none" stroke="#666" stroke-width="2"/>
+
+    <!-- Styles for Hovering and Interactivity -->
+    <style>
+        #shoulders:hover, #chest:hover, #abs:hover, #left-arm:hover, #right-arm:hover, #left-thigh:hover, #right-thigh:hover, #left-leg:hover, #right-leg:hover {
+            stroke: #ffcc00; /* Highlight color on hover */
+            cursor: pointer;
+        }
+    </style>
+</svg>
