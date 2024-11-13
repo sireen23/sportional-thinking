@@ -1,77 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="conn-header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+
+    <!-- Add your custom CSS here -->
     <link rel="stylesheet" href="styles.css">
-    
-    <title>Modern Login Page | AsmrProg</title>
+    <link rel="stylesheet" href="header.css">
+
+    <title data-key="connectingPageTitle">Connecting</title>
+
+    <!-- Firebase config -->
+    <script type="module" src="firebase-config.js" defer></script>
+
+    <!-- intl-tel-input JS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"></script>
 </head>
 
-<body>
+<body data-page-key="connecting">
 
     <!-- Empty container where header.html will be loaded -->
     <div id="header-placeholder"></div>
 
-    <!-- Form Container (below the header) -->
     <div class="container" id="container">
         <!-- Sign-Up Form -->
         <div class="form-container sign-up">
-            <form>
-                <h1>Create Account</h1>
+            <form id="sign-up-form">
+                <h1 data-key="createAccountTitle">Create Account</h1>
                 <div class="social-icons">
                     <a href="#" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
                 </div>
-                <span>or use your email for registration</span>
-                
+                <span data-key="useEmailRegistration">or use your email for registration</span>
+
                 <div class="input-container">
                     <i class="fa-solid fa-user"></i>
-                    <input type="text" placeholder="Name">
+                    <input type="text" id="signup_name" placeholder="Name" data-key="namePlaceholder" required>
                 </div>
-                
+
                 <div class="input-container">
                     <i class="fa-solid fa-envelope"></i>
-                    <input type="email" placeholder="Email">
+                    <input type="email" id="signup_email" placeholder="Email" data-key="emailPlaceholder" required>
                 </div>
-                
+
                 <div class="input-container">
                     <i class="fa-solid fa-lock"></i>
-                    <input type="password" placeholder="Password">
+                    <input type="password" id="signup_password" placeholder="Password" data-key="passwordPlaceholder"
+                        required>
                 </div>
-                
-                <button>Sign Up</button>
+
+                <!-- Phone Number with Area Code and Flag -->
+                <div class="input-container">
+                    <input id="signup_phone" type="tel" name="phone" placeholder="Phone number"
+                        data-key="phonePlaceholder" required>
+                </div>
+
+                <!-- Gender Selection -->
+                <div class="input-container">
+                    <i class="fa-solid fa-venus-mars"></i>
+                    <select id="signup_gender" required data-key="genderSelect">
+                        <option value="" disabled selected data-key="selectGenderOption">Select Gender</option>
+                        <option value="male" data-key="maleOption">Male</option>
+                        <option value="female" data-key="femaleOption">Female</option>
+                        <option value="prefer_not_to_say" data-key="preferNotToSayOption">Prefer not to answer</option>
+                    </select>
+                </div>
+
+                <!-- Age Range Selection -->
+                <div class="input-container">
+                    <i class="fa-solid fa-calendar"></i>
+                    <select id="signup_age_range" required data-key="ageRangeSelect">
+                        <option value="" disabled selected data-key="selectAgeRangeOption">Select Age Range</option>
+                        <option value="14-17" data-key="age14To17Option">14-17</option>
+                        <option value="18-21" data-key="age18To21Option">18-21</option>
+                        <option value="22-30" data-key="age22To30Option">22-30</option>
+                        <option value="30-40" data-key="age30To40Option">30-40</option>
+                        <option value="40+" data-key="age40PlusOption">40+</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submit_signup" data-key="signUpButton">Sign Up</button>
             </form>
         </div>
 
+
         <!-- Sign-In Form -->
         <div class="form-container sign-in">
-            <form>
-                <h1>Sign In</h1>
+            <form id="sign-in-form">
+                <h1 data-key="signIn">Sign In</h1>
                 <div class="social-icons">
                     <a href="#" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
                     <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
                 </div>
-                <span>or use your email password</span>
-                
+                <span data-key="signinSocialText">or use your email password</span>
+
                 <div class="input-container">
                     <i class="fa-solid fa-envelope"></i>
-                    <input type="email" placeholder="Email">
+                    <input type="email" id="signin_email" placeholder="Email" data-key="signinEmailPlaceholder">
                 </div>
-                
+
                 <div class="input-container">
                     <i class="fa-solid fa-lock"></i>
-                    <input type="password" placeholder="Password">
+                    <input type="password" id="signin_password" placeholder="Password"
+                        data-key="signinPasswordPlaceholder">
                 </div>
-                
-                <a href="#" class="forgot-password">Forget Your Password?</a>
-                <button>Sign In</button>
+
+                <a href="#" class="forgot-password" data-key="forgotPasswordText">Forget Your Password?</a>
+                <button type="submit" id="submit_signin" data-key="submitSignin">Sign In</button>
             </form>
         </div>
 
@@ -79,29 +122,72 @@
         <div class="toggle-container">
             <div class="toggle">
                 <div class="toggle-panel toggle-left">
-                    <h1>Welcome Back!</h1>
-                    <p>Enter your personal details to use all of site features</p>
-                    <button class="hidden" id="login">Sign In</button>
+                    <h1 data-key="welcomeBackTitle">Welcome Back!</h1>
+                    <p data-key="welcomeBackDescription">Enter your personal details to use all of site features</p>
+                    <button class="hidden" id="login" data-key="signIn">Sign In</button>
                 </div>
                 <div class="toggle-panel toggle-right">
-                    <h1>Hello, Friend!</h1>
-                    <p>Register with your personal details to use all of site features</p>
-                    <button class="hidden" id="register">Sign Up</button>
+                    <h1 data-key="helloFriendTitle">Hello, Friend!</h1>
+                    <p data-key="helloFriendDescription">Register with your personal details to use all of site features
+                    </p>
+                    <button class="hidden" id="register" data-key="submitSignup">Sign Up</button>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="connecting.js"></script>
+    <!-- intl-tel-input Initialization Script -->
+    <script>
+        const input = document.querySelector("#signup_phone");
+        const iti = window.intlTelInput(input, {
+            initialCountry: "auto",
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js", // For validation and number formatting
+            separateDialCode: true, // Displays the dial code separately
+            preferredCountries: ["us", "gb", "ng"], // Set preferred countries
+            geoIpLookup: function (callback) {
+                fetch('https://ipinfo.io/json', { headers: { 'Accept': 'application/json' } })
+                    .then((resp) => resp.json())
+                    .then((resp) => {
+                        const countryCode = (resp && resp.country) ? resp.country : "us";
+                        callback(countryCode);
+                    })
+                    .catch(() => {
+                        callback("us");
+                    });
+            }
+        });
+    </script>
 
     <script>
-        // Load the header.html into the placeholder div
-        fetch('header.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('header-placeholder').innerHTML = data;
-            });
+        // Toggle logic embedded in the HTML file
+        const container = document.getElementById('container');
+        const registerBtn = document.getElementById('register');
+        const loginBtn = document.getElementById('login');
+
+        // Check the URL for query parameters to determine which form to display
+        const urlParams = new URLSearchParams(window.location.search);
+        const formType = urlParams.get('form');
+
+        if (formType === 'register') {
+            container.classList.add('active'); // Show sign-up form
+        } else {
+            container.classList.remove('active'); // Default to login form
+        }
+
+        // Event listeners for manual toggling via buttons
+        registerBtn.addEventListener('click', () => {
+            container.classList.add("active");
+        });
+
+        loginBtn.addEventListener('click', () => {
+            container.classList.remove("active");
+        });
+
     </script>
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="language-handler.js"></script>
+
 
 </body>
 

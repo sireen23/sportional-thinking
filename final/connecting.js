@@ -1,22 +1,64 @@
-const container = document.getElementById('container');
-const registerBtn = document.getElementById('register');
-const loginBtn = document.getElementById('login');
+// Import Firebase Authentication and Firestore from firebase-config.js
+import { auth, db } from './firebase-config.js';
 
-// Check the URL for query parameters to determine which form to display
-const urlParams = new URLSearchParams(window.location.search);
-const formType = urlParams.get('form');
+// Sign-up form submission handler
+const signUpForm = document.getElementById('sign-up-form');
+signUpForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
 
-if (formType === 'register') {
-    container.classList.add('active'); // Show sign-up form
-} else {
-    container.classList.remove('active'); // Default to login form
-}
+    const name = document.getElementById('signup-name').value;
+    const email = document.getElementById('signup-email').value;
+    const password = document.getElementById('signup-password').value;
 
-// Event listeners for manual toggling via buttons
-registerBtn.addEventListener('click', () => {
-    container.classList.add("active");
+    try {
+        // Create user with Firebase Authentication
+        const userCredential = await auth.createUserWithEmailAndPassword(email, password);
+        const user = userCredential.user;
+        console.log("User created:", user);
+
+        // Add user data to Firestore
+        await db.collection('users').doc(user.uid).set({
+            name: name,
+            email: email
+        });
+
+        console.log("User data added to Firestore.");
+        alert("Account created successfully!");
+
+    } catch (error) {
+        console.error("Error signing up or writing to Firestore:", error);
+        alert("Error: " + error.message);
+    }
 });
 
-loginBtn.addEventListener('click', () => {
-    container.classList.remove("active");
+// Sign-in form submission handler
+const signInForm = document.getElementById('sign-in-form');
+signInForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const email = document.getElementById('signin-email').value;
+    const password = document.getElementById('signin-password').value;
+
+    try {
+        // Authenticate user with Firebase Authentication
+        const userCredential = await auth.signInWithEmailAndPassword(email, password);
+        const user = userCredential.user;
+        console.log("User signed in:", user);
+
+        // Fetch user details from Firestore
+        const docRef = db.collection('users').doc(user.uid);
+        const docSnap = await docRef.get();
+
+        if (docSnap.exists()) {
+            const userData = docSnap.data();
+            console.log("User data:", userData);
+            alert(`Welcome back, ${userData.name}!`);
+        } else {
+            alert("No user data found in Firestore.");
+        }
+
+    } catch (error) {
+        console.error("Error signing in:", error);
+        alert("Error: " + error.message);
+    }
 });
