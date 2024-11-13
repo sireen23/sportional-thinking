@@ -1,17 +1,16 @@
 /* General header styles */
 header {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: space-between; /* Space between left-aligned logo-title, nav-items, and right-aligned right-elements */
+    align-items: center; /* Align items at the center vertically */
     background-color: #e0e0e0;
     padding: 10px 20px;
-    position: fixed; /* Make the header fixed */
-    top: 0;
-    left: 0;
-    width: 100%;
+    position: relative;
     z-index: 1000;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+
+
 
 /* Adjusting the margin between logo-title and nav-items */
 /* Logo and title */
@@ -37,6 +36,7 @@ header {
     display: flex;
     gap: 20px; /* Controls the space between the navigation links */
     margin-left: 0; /* Removes unnecessary left margin */
+    margin-right: 30px;
 }
 
 .nav-link {
@@ -50,6 +50,8 @@ header {
     color: #127568;
 }
 
+
+
 /* Right-aligned elements (language select, login, signup) */
 .right-elements {
     display: flex;
@@ -57,6 +59,8 @@ header {
     gap: 15px; /* Slightly reduce space between right-aligned elements */
     margin-left: auto; /* Pushes the right-elements to the far right */
 }
+
+
 
 /* Custom Select Styles */
 .custom-select {
@@ -100,3 +104,88 @@ header {
 .sign-up-btn:hover {
     background-color: #0f635a;
 }
+
+/* Style for the circular profile icon */
+.profile-icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #127568;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+}
+
+
+
+/* Show the dropdown on hover */
+.profile-icon-container:hover .dropdown-menu {
+    display: block;
+}
+
+.active-nav {
+    color: #127568;
+    font-weight: bold; /* Optional to make it more visible */
+}
+
+.rtl-header {
+    direction: rtl;
+    text-align: right; /* Adjust as needed for your design */
+}
+
+.rtl-header .nav-items {
+    /* Example adjustments for navigation links */
+    display: flex;
+    justify-content: flex-end; /* Adjust alignment if necessary */
+}
+
+.rtl-header .logo-title {
+    /* Adjust logo and text alignment */
+    flex-direction: row-reverse;
+}
+
+
+/* RTL-specific styles for the header */
+.rtl-header {
+    direction: rtl;
+    text-align: right; /* Adjust as needed for your design */
+}
+
+.rtl-header .nav-items {
+    display: flex;
+    justify-content: flex-end; /* Adjust alignment if necessary */
+}
+
+.rtl-header .logo-title {
+    flex-direction: row-reverse; /* Adjust logo and text alignment */
+}
+
+.rtl-header .right-elements {
+    margin-left: 0; /* Reset margin-left */
+    margin-right: auto; /* Push elements to the left */
+    justify-content: flex-start; /* Align elements to the left within the container */
+}
+
+.rtl-header .profile-icon-container {
+    order: -1; /* Move to the start of the flex container */
+}
+
+
+.rtl-header .custom-select{
+    order: 0; /* Move to the start of the flex container */
+    margin-right: 30px;
+
+}
+
+#languageSelector {
+    padding-left: 30px; /* Space for the flag */
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 20px 20px;
+}
+

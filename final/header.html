@@ -1,28 +1,30 @@
-<div class="header-container">
+<!-- header.html -->
+<div class="header-container" id="headerContainer" data-page-key="header">
     <header>
         <div class="logo-title">
-            <!-- Wrap logo and title in an anchor tag linking to index.html -->
             <a href="index.html" style="text-decoration: none; display: flex; align-items: center;">
                 <img src="images/shir_logo_white.png" alt="Logo" class="logo">
-                <span id="site-title" >SPORTIONAL<br>THINKING</span>
+                <span id="site-title">SPORTIONAL<br>THINKING</span>
             </a>
         </div>
 
         <nav class="nav-items">
-            <a href="home1.html" class="nav-link">Workouts</a>
-            <a href="library.html" class="nav-link">Library</a>
-            <a href="about.html" class="nav-link">About</a>
-            <a href="more.html" class="nav-link">More</a>
+            <a href="workouts.html" class="nav-link" data-key="navWorkouts">Workouts</a>
+            <a href="library.html" class="nav-link" data-key="navLibrary">Library</a>
+            <a href="about.html" class="nav-link" data-key="navAbout">About</a>
         </nav>
 
-        <div class="right-elements">
-            <select id="language-select" class="custom-select" onchange="changeLanguage(this.value)">
-                <option value="en">English</option>
-                <option value="he">עברית</option>
-                <option value="ar">العربية</option>
-            </select>
-            <a href="connecting.html?form=login" class="login-btn">Log In</a>
-            <a href="connecting.html?form=register" class="sign-up-btn">Sign Up</a>
+        <select id="languageSelector" class="custom-select">
+            <option value="en">English</option>
+            <option value="he">Hebrew</option>
+        </select>    
+
+        <div class="right-elements" id="auth-state">
+            <!-- Default state: Log In and Sign Up buttons (to be replaced dynamically) -->
+            <a href="connecting.html?form=login" class="login-btn" data-key="btnLogin">Log In</a>
+            <a href="connecting.html?form=register" class="sign-up-btn" data-key="btnSignup">Sign Up</a>
+            
         </div>
+
     </header>
 </div>
