@@ -10,7 +10,7 @@
     padding: 20px;
     height: 100vh;
     position: fixed;
-    left: 0;
+    left: -10px;
     top: 50px; /* Align with the top of the viewport */
     margin: 0;
     display: flex;
@@ -61,6 +61,7 @@
     font-size: 17px;
     position: relative; /* Allows positioning of the vertical line */
     transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover effects */
+    text-decoration: none;
 }
 
 .menu-item .icon {
@@ -73,7 +74,7 @@
     background-color: #E0E0E0; /* Change background color on hover */
     color: black; /* Optional: Change text color on hover */
     border-radius: 10px;
-    width: 90%;
+    width: 70%;
 }
 
 /* Add the vertical line on the right */
@@ -83,7 +84,7 @@
     top: 0;
     bottom: 0;
     width: 5px;
-    right: -18px;
+    right: -25px;
     background-color: #D97B66;
     border-radius: 3px; /* Optional: Add some rounding to the edges */
 }
@@ -115,3 +116,23 @@
     padding: 20px;
     width: 85%;
 }
+
+.menu-item.active {
+    background-color: #E0E0E0; /* Highlight color for the active item */
+    border-radius: 10px;
+    width: 70%;
+}
+
+/* Add the vertical line on the right for the active item */
+.menu-item.active::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    right: -25px;
+    background-color: #D97B66; /* You can change this color if needed */
+    border-radius: 3px;
+}
+
+
