@@ -1,0 +1,795 @@
+{
+    "1_joint": [
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "elbow",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "elbow_flexion.mp4",
+            "info": "Target muscles: Brachialis, Brachioradialis, Biceps Brachii. Common mistakes: not using scapular stabilization, movement of the back"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "upper body part",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "upper_body_flexion.mp4",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "upper body part",
+            "movement": "extension",
+            "contenttype": "video",
+            "outcome": "upper_body_extension.mp4",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "knee",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "knee_flexion.mp4",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "pelvis",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "pelvis_flexion.mp4",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "pelvis",
+            "movement": "extension",
+            "contenttype": "video",
+            "outcome": "hip_extension.mp4",
+            "info": "Target muscles: Hamstrings, Gluteus Maximus. Common mistakes: movement of the back"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "shoulder",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "shoulder_flexion.mp4",
+            "info": "Target muscles: Coracobrachialis, Clavicular part of pectoralis major, Anterior Deltoid. Common mistakes: shoulder internal rotation"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "shoulder",
+            "movement": "extension",
+            "contenttype": "image",
+            "outcome": "shoulder_extension.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "elbow",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "elbow_flexion_lying.mp4",
+            "info": "Target muscles: Biceps Brachii. Common mistakes: not using scapular stabilization, movement of the back"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "upper body part",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "upperBodyFlexion_lying.mp4",
+            "info": "Target muscles: External and internal oblique, Rectus abdominis. Common mistakes: pulling forward the neck."
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "pelvis",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "pelvis_flexion_lying.mp4",
+            "info": "Target muscles: Rectus abdominis iliacus, psoas major transverse abdominis. Common mistakes: movement in the lumbar spine."
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "shoulder",
+            "movement": "flexion",
+            "contenttype": "image",
+            "outcome": "shoulder_flexion_lyng.png",
+            "info": "It's possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "elbow",
+            "movement": "flexion",
+            "contenttype": "video",
+            "outcome": "elbow_flexion_onFour.mp4",
+            "info": "Target muscles: Rectus abdominis, external oblique, internal oblique. Common mistakes: collapse of pelvis"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "upper body part",
+            "movement": "flexion",
+            "contenttype": "image",
+            "outcome": "41.png",
+            "info": "It's possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "upper body part",
+            "movement": "extension",
+            "contenttype": "image",
+            "outcome": "40.png",
+            "info": "It's possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "knee",
+            "movement": "flexion",
+            "contenttype": "image",
+            "outcome": "42.png",
+            "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "pelvis",
+            "movement": "extension",
+            "contenttype": "image",
+            "outcome": "43.png",
+            "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "shoulder",
+            "movement": "flexion",
+            "contenttype": "image",
+            "outcome": "44.png",
+            "info": "It's possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joint": 1,
+            "organ": "shoulder",
+            "movement": "extension",
+            "contenttype": "image",
+            "outcome": "45.png",
+            "info": "It's possible, but there are no exercises in this form, and this is only possible with one leg"
+        }
+    ],
+
+
+
+
+
+
+    "2_joints": [
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "2.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "3.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "4.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "5.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "6.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "7.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "video",
+            "outcome": "Seated Row (Machine).mp4",
+            "info": "Usually performed while sitting. Target muscles: Latissimus dorsi, Rhomboids. Common mistakes: movement of the back"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "9.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "67.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "10.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "11.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "12.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["extension", "extension"],
+            "contenttype": "picture",
+            "outcome": "13.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "14.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "15.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "16.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "video",
+            "outcome": "squat.mp4",
+            "info": "Target muscles: Quadriceps femoris and Gluteus maximus. Common mistakes: knee collapse, Back is not straight."
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "18.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "19.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "20.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "21.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "22.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "23.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "extension"],
+            "contenttype": "picture",
+            "outcome": "24.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "26.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "27.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "29.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "68.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["shoulder", "elbow"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "31.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "32.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "33.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "video",
+            "outcome": "Jack_Knife_Sit_up.mp4",
+            "info": "It is also possible with bent knees. Target muscles: Rectus abdominis, Iliacus, Psoas major. Common mistakes: movement in the lumbar spine."
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "35.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "34.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "37.png",
+            "info": "Its possible, but not in this model of the application"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "36.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "39.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "laying",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "38.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "46.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "upper body part"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "47.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "48.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "49.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand and one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "50.png",
+            "info": "Its possible, but there are no exercises in this form"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["elbow", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "video",
+            "outcome": "push_ups.mp4",
+            "info": "Target muscles: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "51.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "knee"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "53.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "54.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "pelvis"],
+            "movements": ["extension", "extension"],
+            "contenttype": "picture",
+            "outcome": "56.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "55.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "59.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "56.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "59.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["upper body part", "shoulder"],
+            "movements": ["extension", "extension"],
+            "contenttype": "picture",
+            "outcome": "60.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "video",
+            "outcome": "Mountain Climbers (Parallettes).mp4",
+            "info": "Target muscles: Transverse abdominis, Rectus abdominis. Common mistakes: Bouncing your hips up and down."
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "pelvis"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "62.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "flexion"],
+            "contenttype": "picture",
+            "outcome": "63.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["knee", "shoulder"],
+            "movements": ["flexion", "extension"],
+            "contenttype": "picture",
+            "outcome": "64.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "flexion"],
+            "contenttype": "picture",
+            "outcome": "65.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+        },
+        {
+            "start_position": "standing on four",
+            "repeat": 10,
+            "joints": 2,
+            "organs": ["pelvis", "shoulder"],
+            "movements": ["extension", "extension"],
+            "contenttype": "picture",
+            "outcome": "66.png",
+            "info": "Its possible, but there are no exercises in this form, and this is only possible with one leg and one hand"
+        }
+
+      
+    ]
+  }
+  
