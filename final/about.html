@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About the Website</title>
+  <link rel="stylesheet" href="header.css">
+  <style>
+    /* Base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      background-color: #F6F6F6;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Header Placeholder Styling */
+    #header-placeholder {
+      height: 60px;
+      width: 100%;
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Main Content Styles */
+    .main-content {
+      margin-top: 80px;
+      /* Adjust to provide space for the fixed header */
+      width: 100%;
+      max-width: 1200px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Main Title */
+    .main-title {
+      color: #E8B025;
+      font-size: 2em;
+      font-weight: bold;
+      margin-top: 0.5em;
+      margin-bottom: 0.5em;
+    }
+
+    /* Secondary Title */
+    .secondary-title {
+      color: black;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 2em;
+    }
+
+    /* Container for the Squares */
+    .squares-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1em;
+      /* margin-bottom: 2em; */
+    }
+
+    /* Individual Square */
+    .square {
+      background-color: #EBEDE9;
+      width: 180px;
+      height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1em;
+      font-size: 1em;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+      color: #22A59F;
+    }
+
+    .square:hover {
+      transform: scale(1.05);
+      /* Pop-up effect */
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+      /* Enhanced shadow on hover */
+    }
+
+    .square.selected {
+      background-color: #F6F6F6;
+      /* Change color of the selected square */
+      box-shadow: none;
+      /* Remove shadow */
+    }
+
+    .square .icon {
+      width: 40px;
+      /* Adjust size as needed */
+      height: 40px;
+      margin-bottom: 10px;
+      /* Space between icon and text */
+    }
+
+    /* Content Display Area */
+    .content-display {
+      /* margin-top: 2em; */
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+      text-align: left;
+      display: none;
+    }
+
+    .content-display h2 {
+      color: #E8B025;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .content-display p {
+      color: #555;
+      font-size: 1em;
+    }
+
+    /* Puzzle Container */
+    /* Puzzle Container */
+    .puzzle-container {
+      display: none;
+      /* Hidden initially, shown when relevant */
+      gap: 45px;
+      margin-top: 40px;
+      /* gap: 10px; */
+    }
+
+    /* Puzzle Piece Styling */
+    .puzzle-piece {
+      position: relative;
+      width: 170px;
+      height: 150px;
+      background-color: #ccc;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9em;
+      font-weight: bold;
+      text-align: center;
+      color: white;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+
+    /* Pseudo-elements for creating circles (right pop-out) */
+    .puzzle-piece::after {
+      content: "";
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      background-color: inherit;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    /* Pseudo-elements for creating holes (left indentation) */
+    .puzzle-piece::before {
+      content: "";
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      background-color: #F6F6F6;
+      /* Matches the background color */
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    /* First piece - only has a right circle */
+    .puzzle-piece:nth-child(1)::after {
+      right: -30px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .puzzle-piece:nth-child(1)::before {
+      display: none;
+      /* No hole on the left */
+    }
+
+    /* Middle pieces - have left hole and right circle */
+    .puzzle-piece:nth-child(n+2):nth-child(-n+4)::after {
+      right: -30px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .puzzle-piece:nth-child(n+2):nth-child(-n+4)::before {
+      left: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* New puzzle piece - has both left hole and right circle */
+    .puzzle-piece:nth-child(5)::after {
+      right: -30px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .puzzle-piece:nth-child(5)::before {
+      left: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Last piece - only has a left hole */
+    .puzzle-piece:nth-child(6)::after {
+      display: none;
+      /* No circle on the right */
+    }
+
+    .puzzle-piece:nth-child(6)::before {
+      left: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Add animation to the last puzzle piece */
+    .puzzle-piece:last-child {
+      animation: flyOut 5s ease-in-out infinite;
+      /* Adjust duration and easing as needed */
+      transform-origin: center center;
+      /* Adjust origin for rotation or movement */
+    }
+
+    /* Keyframes for fly out animation */
+    @keyframes flyOut {
+      0% {
+        transform: translate(0, 0) rotate(0deg);
+      }
+
+      30% {
+        transform: translate(10px, -20px) rotate(-5deg);
+      }
+
+      70% {
+        transform: translate(-20px, -40px) rotate(10deg);
+      }
+
+      100% {
+        transform: translate(50px, -80px) rotate(-15deg);
+      }
+    }
+
+    /* Base styles for puzzle pieces */
+    .puzzle-piece {
+      opacity: 0;
+      /* Start hidden */
+      transform: translateY(20px);
+      /* Initial position */
+      transition: opacity 0.5s ease, transform 0.5s ease;
+      /* Smooth transition */
+
+    }
+
+    /* CSS class to trigger the jump animation */
+    .puzzle-piece.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Carousel Container */
+    .carousel-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      max-width: 1000px;
+      margin: 20px auto;
+      overflow: hidden;
+      height: 400px;
+      /* Hide overflow for carousel effect */
+    }
+
+    /* Carousel Images Wrapper */
+    .carousel-images {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    /* Carousel Image */
+    .carousel-image {
+      width: 200px;
+      height: auto;
+      margin: 0 10px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      opacity: 0.6;
+      border-radius: 8px;
+      border: 5px solid white;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Active Image Styling (Larger and Clearer) */
+    .carousel-image.active {
+      width: 200px;
+      /* Larger size for active image */
+      transform: scale(1.2);
+      /* Slightly enlarged */
+      opacity: 1;
+    }
+
+    /* Carousel Buttons */
+    .carousel-btn {
+      background-color: #E8B025;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      padding: 10px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+    }
+
+    .left-btn {
+      left: 10px;
+    }
+
+    .right-btn {
+      right: 10px;
+    }
+
+    /* Add hover effect to circle container */
+    .circle-container:hover {
+      transform: scale(1.1);
+      /* Increase size slightly */
+      transition: transform 0.3s ease-in-out;
+      /* Smooth transition */
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content Section -->
+  <div class="main-content">
+    <!-- Main Title -->
+    <div class="main-title">About the Website</div>
+
+    <!-- Secondary Title -->
+    <div class="secondary-title">
+      Learn about the interactive features and educational value of our platform
+    </div>
+
+    <div class="squares-container">
+      <div class="square" onclick="showContent('about')">
+        <img src="images/about.png" alt="About Icon" class="icon">
+        About Me
+      </div>
+      <div class="square" onclick="showContent('research-mentors')">
+        <img src="images/mentoring.png" alt="Muscle Activation Icon" class="icon">
+        Research Mentors
+      </div>
+      <div class="square" onclick="showContent('purpose')">
+        <img src="images/target.png" alt="Purpose Icon" class="icon">
+        Purpose and Background
+      </div>
+      <div class="square" onclick="showContent('how-it-works')">
+        <img src="images/info.png" alt="How It Works Icon" class="icon">
+        How It Works
+      </div>
+      <div class="square" onclick="showContent('self-comparison')">
+        <img src="images/scale.png" alt="Self Comparison Icon" class="icon">
+        Self-Comparison Tool
+      </div>
+      <div class="square" onclick="showContent('computational-thinking')">
+        <img src="images/benefit.png" alt="Benefits Icon" class="icon">
+        Benefits of Computational Thinking
+      </div>
+    </div>
+
+    <!-- Content Display Area -->
+    <div id="content-display" class="content-display">
+      <h2 id="content-title"></h2>
+      <p id="content-paragraph"></p>
+
+      <!-- Puzzle Pieces Container (for How It Works section) -->
+      <div id="puzzle-container" class="puzzle-container">
+        <div class="puzzle-piece" style="background-color: #B3DDD1;">Start Position of the Body</div>
+        <div class="puzzle-piece" style="background-color: #E8B298;">Number of Repeats</div>
+        <div class="puzzle-piece" style="background-color: #F3C170;">Number of Joints</div>
+        <div class="puzzle-piece" style="background-color: #E58150;">Muscles / Organs</div>
+        <div class="puzzle-piece" style="background-color: #7D919A;">Movement</div>
+        <div class="puzzle-piece" style="background-color: #88B18D;">Video / Image Output</div>
+      </div>
+
+      <!-- Carousel Container -->
+      <div id="image-carousel" class="carousel-container" style="display: none;">
+        <button class="carousel-btn left-btn" onclick="prevImage()">&#9664;</button>
+        <div class="carousel-images">
+          <img src="images/knee.png" alt="Knee" class="carousel-image">
+          <img src="images/shoulder.png" alt="Shoulder" class="carousel-image">
+          <img src="images/upper.png" alt="Upper Body" class="carousel-image">
+          <img src="images/elbow.png" alt="Elbow" class="carousel-image">
+          <img src="images/pelvis.png" alt="Pelvis" class="carousel-image">
+        </div>
+        <button class="carousel-btn right-btn" onclick="nextImage()">&#9654;</button>
+      </div>
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+  <!-- JavaScript for Displaying Content -->
+  <script>
+
+    const carouselImages = document.querySelectorAll('.carousel-image');
+    let activeIndex = 2; // Start with the middle image as active
+
+    function updateCarousel() {
+      carouselImages.forEach((img, index) => {
+        img.classList.remove('active');
+        if (index === activeIndex) {
+          img.classList.add('active');
+        }
+      });
+
+      // Center the active image
+      const offset = -((activeIndex * (carouselImages[0].offsetWidth + 20)) - (carouselImages[0].offsetWidth / 2));
+      document.querySelector('.carousel-images').style.transform = `translateX(${offset}px)`;
+    }
+
+    function prevImage() {
+      activeIndex = (activeIndex - 1 + carouselImages.length) % carouselImages.length;
+      updateCarousel();
+    }
+
+    function nextImage() {
+      activeIndex = (activeIndex + 1) % carouselImages.length;
+      updateCarousel();
+    }
+
+    // Initialize the carousel
+    document.addEventListener("DOMContentLoaded", function () {
+      updateCarousel();
+    });
+
+
+
+
+    function showContent(contentType) {
+      // Reset all squares' background color
+      document.querySelectorAll('.square').forEach(square => {
+        square.classList.remove('selected');
+      });
+
+      // Add 'selected' class to clicked square
+      event.currentTarget.classList.add('selected');
+
+      // Display the content based on the clicked square
+      const contentDisplay = document.getElementById('content-display');
+      const contentTitle = document.getElementById('content-title');
+      const contentParagraph = document.getElementById('content-paragraph');
+      const puzzleContainer = document.getElementById('puzzle-container');
+      const imageCarousel = document.getElementById('image-carousel');
+
+      contentDisplay.style.display = 'block';
+
+      // Hide containers by default
+      puzzleContainer.style.display = 'none';
+      imageCarousel.style.display = 'none';
+
+      if (contentType === 'purpose') {
+        contentTitle.innerText = 'Purpose and Background';
+        contentParagraph.innerText = "This website addresses a need in physical education for an interactive, practical way to understand body movements and muscle engagement. Traditional fitness apps focus on exercises but often lack a component to educate users on the 'how' and 'why' behind each movement. This platform, therefore, provides a space where students, teachers, and fitness enthusiasts can build their understanding of physical activities through hands-on coding and visual feedback.";
+
+        // Show the image carousel
+        imageCarousel.style.display = 'flex';
+      } else if (contentType === 'how-it-works') {
+        contentTitle.innerText = 'How It Works';
+        contentParagraph.innerText = "Our website guides users through building exercises step-by-step using block-based coding, enabling them to customize exercises and learn which body parts and muscles are active in each movement. As users assemble exercises with the coding blocks, they can preview an animation of the exercise, which helps them visualize muscle engagement and body mechanics in real time.";
+        puzzleContainer.style.display = 'flex'; // Show puzzle pieces
+        const puzzlePieces = document.querySelectorAll('.puzzle-piece');
+        puzzlePieces.forEach((piece, index) => {
+          piece.classList.remove('show');
+          setTimeout(() => {
+            piece.classList.add('show');
+          }, index * 300); // Adjust the delay as needed (300ms per piece)
+        });
+      } else if (contentType === 'research-mentors') {
+        contentTitle.innerText = 'Research Mentors';
+
+        // Clear previous content
+        contentParagraph.innerHTML = ''; // Clear existing content
+
+        // Array of mentor data
+        const mentors = [
+          {
+            name: 'Prof. Sharona T. Levi',
+            title: 'Researcher at the Faculty of Education, University of Haifa',
+            focus: 'Focuses on developing learning of complex systems and deepening scientific understanding through simulations.'
+          },
+          {
+            name: 'Prof. Roni Lidor',
+            title: 'Lecturer and Researcher at the Faculty of Movement and Sports Sciences, Levinsky-Wingate Academic Center',
+            focus: 'Focuses on the study of motor learning processes, particularly the execution, acquisition, and transfer of closed motor skills with internal rhythm.'
+          }
+        ];
+
+        // Create and append mentor content
+        mentors.forEach(mentor => {
+          // Create container for each mentor
+          const mentorContainer = document.createElement('div');
+          mentorContainer.style.marginBottom = '20px';
+          mentorContainer.style.padding = '15px';
+          mentorContainer.style.border = '1px solid #ccc'; // Optional border for styling
+          mentorContainer.style.borderRadius = '8px'; // Rounded corners
+          mentorContainer.style.backgroundColor = '#f9f9f9'; // Light background color
+          mentorContainer.style.boxShadow = '0 4px 8px rgba(0, 0, 0, 0.2)';
+
+          // Create and append mentor name
+          const mentorName = document.createElement('h3');
+          mentorName.innerText = mentor.name;
+          mentorName.style.marginBottom = '5px'; // Space below name
+          mentorName.style.color = '#333'; // Color for the name
+          mentorContainer.appendChild(mentorName);
+
+          // Create and append mentor title
+          const mentorTitle = document.createElement('p');
+          mentorTitle.innerText = mentor.title;
+          mentorTitle.style.margin = '5px 0';
+          // mentorTitle.style.fontStyle = 'italic'; // Italicized text for title
+          mentorContainer.appendChild(mentorTitle);
+
+          // Create and append mentor focus
+          const mentorFocus = document.createElement('p');
+          mentorFocus.innerText = mentor.focus;
+          mentorFocus.style.margin = '5px 0';
+          mentorContainer.appendChild(mentorFocus);
+
+          // Append mentor container to the content paragraph
+          contentParagraph.appendChild(mentorContainer);
+        });
+
+        // Hide other elements if needed
+        puzzleContainer.style.display = 'none';
+      }
+      else if (contentType === 'self-comparison') {
+        contentTitle.innerText = 'Self-Comparison Tool';
+        contentParagraph.innerText = "Users can film themselves performing exercises and then compare their movements side-by-side with an animated guide. This tool promotes self-correction and gradual improvement in technique, helping users build confidence and improve accuracy.";
+
+        // Create and add the image
+        const comparisonImage = document.createElement('img');
+        comparisonImage.src = 'images/comparing.png'; // Replace with your actual image path
+        comparisonImage.alt = 'Self Comparison Illustration';
+        comparisonImage.style.width = '100%'; // Adjust size as needed (e.g., '300px' or any other value)
+        comparisonImage.style.marginTop = '10px'; // Add some spacing
+
+        // Append the image to the content paragraph or container
+        contentParagraph.appendChild(comparisonImage);
+
+        puzzleContainer.style.display = 'none';
+      }
+      else if (contentType === 'computational-thinking') {
+        contentTitle.innerText = 'Benefits of Computational Thinking';
+
+        // Clear previous content
+        contentParagraph.innerHTML = "By integrating computational thinking with physical activity, our platform enables users to approach fitness with a problem-solving mindset. This coding-based approach not only engages users but also fosters:<br><br>";
+
+        // Create container for the infographic
+        const infographicContainer = document.createElement('div');
+        infographicContainer.style.position = 'relative';
+        infographicContainer.style.width = '100%';
+        infographicContainer.style.maxWidth = '900px';
+        infographicContainer.style.margin = '20px auto';
+        infographicContainer.style.display = 'flex';
+        infographicContainer.style.justifyContent = 'center';
+        infographicContainer.style.alignItems = 'center';
+
+        // Create the horizontal white line with shadow
+        const line = document.createElement('div');
+        line.style.position = 'absolute';
+        line.style.width = '90%';
+        line.style.height = '20px';
+        line.style.backgroundColor = 'white';
+        line.style.boxShadow = '0 4px 8px rgba(0, 0, 0, 0.2)';
+        line.style.zIndex = '1'; // Base z-index for the line
+        line.style.borderRadius = '10px'; // Rounded corners for line
+        infographicContainer.appendChild(line);
+
+        // Data for circles with specific overlaying requirements
+        const circleData = [
+          { text: 'Enhanced Understanding of Movements', borderColor: '#C8C8C8', outerCircleZIndex: '0' }, // Behind the line
+          { text: 'Increased Retention through Active Learning', borderColor: '#8BC34A', outerCircleZIndex: '2' }, // Overlaying the line
+          { text: 'Higher Engagement with Interactive Elements', borderColor: '#03A9F4', outerCircleZIndex: '0' }, // Behind the line
+          { text: 'Improved Confidence in Physical Education', borderColor: '#FFC107', outerCircleZIndex: '2' } // Overlaying the line
+        ];
+
+        circleData.forEach((data, index) => {
+          // Create container for each circle
+          const circleContainer = document.createElement('div');
+          circleContainer.className = 'circle-container'; // Add class for hover effect
+          circleContainer.style.position = 'relative';
+          circleContainer.style.width = '150px';
+          circleContainer.style.height = '150px';
+          circleContainer.style.borderRadius = '50%';
+          circleContainer.style.backgroundColor = '#F2F2F2';
+          circleContainer.style.border = '6px solid white'; // White border for the content circle
+          circleContainer.style.boxShadow = '0 4px 8px rgba(0, 0, 0, 0.2)';
+          circleContainer.style.margin = '0 20px'; // Spacing between circles
+          circleContainer.style.display = 'flex';
+          circleContainer.style.justifyContent = 'center';
+          circleContainer.style.alignItems = 'center';
+          circleContainer.style.zIndex = '3'; // Ensure main circles are above the line
+          circleContainer.style.transition = 'transform 0.3s ease-in-out'; // Smooth transition for hover
+
+          // Create outer circle with border only
+          const outerCircle = document.createElement('div');
+          outerCircle.style.position = 'absolute';
+          outerCircle.style.width = '180px'; // Adjust size as needed
+          outerCircle.style.height = '180px'; // Adjust size as needed
+          outerCircle.style.borderRadius = '50%';
+          outerCircle.style.border = `10px solid ${data.borderColor}`; // Thicker border
+          outerCircle.style.zIndex = data.outerCircleZIndex; // Set z-index based on the data
+
+          // Create text inside the circle
+          const circleText = document.createElement('div');
+          circleText.style.position = 'relative';
+          circleText.style.textAlign = 'center';
+          circleText.style.fontSize = '14px';
+          circleText.style.color = '#333';
+          circleText.style.padding = '10px';
+          circleText.innerText = data.text;
+
+          // Append elements
+          circleContainer.appendChild(outerCircle);
+          circleContainer.appendChild(circleText);
+          infographicContainer.appendChild(circleContainer);
+        });
+
+        // Append infographic container to the content paragraph
+        contentParagraph.appendChild(infographicContainer);
+
+        puzzleContainer.style.display = 'none';
+      }
+
+      else if (contentType === 'about') {
+        contentTitle.innerText = 'About Me - Shir Perkis Amir - Project Creator and Researcher'
+
+        // Clear previous content
+        contentParagraph.innerHTML = '';
+
+        // Create a container for the image and background shapes
+        const imageContainer = document.createElement('div');
+        imageContainer.style.position = 'relative';
+        imageContainer.style.width = '150px'; // Adjust dimensions as needed
+        imageContainer.style.height = '200px'; // Adjust dimensions as needed
+        imageContainer.style.display = 'inline-block';
+        imageContainer.style.marginRight = '40px'; // Space to separate from the timeline
+        imageContainer.style.marginLeft = '40px'; // Space to separate from the timeline
+        imageContainer.style.marginBottom = '40px'; // Space to separate from the timeline
+
+
+
+        // Create and add background shape image 1
+        const shapeImage1 = document.createElement('img');
+        shapeImage1.src = 'images/shape1.png'; // Replace with your actual image path
+        shapeImage1.alt = 'Background Shape 1';
+        shapeImage1.style.position = 'absolute';
+        shapeImage1.style.width = '100%'; // Adjust size as needed
+        shapeImage1.style.height = 'auto'; // Maintain aspect ratio
+        shapeImage1.style.zIndex = '1'; // Ensure it appears above shape 2
+        shapeImage1.style.transform = 'rotate(0deg)'; // No rotation for shape 1
+
+        // Create and add background shape image 2 (rotated)
+        const shapeImage2 = document.createElement('img');
+        shapeImage2.src = 'images/shape2.png'; // Replace with your actual image path
+        shapeImage2.alt = 'Background Shape 2';
+        shapeImage2.style.position = 'absolute';
+        shapeImage2.style.width = '100%'; // Slightly larger for layering effect
+        shapeImage2.style.height = 'auto'; // Maintain aspect ratio
+        shapeImage2.style.zIndex = '0'; // Ensure it appears below shape 1
+        shapeImage2.style.left = '-10px'; // Offset positioning for better layering
+        shapeImage2.style.top = '10px';
+        shapeImage2.style.transform = 'rotate(-15deg)'; // Apply rotation
+
+        // Create the main image
+        const aboutImage = document.createElement('img');
+        aboutImage.src = 'images/shir_profile.png'; // Replace with the actual image path
+        aboutImage.alt = 'Website Custom Image';
+        aboutImage.style.width = '100%';
+        aboutImage.style.height = 'auto';
+        aboutImage.style.zIndex = '2'; // Ensure it appears above both shapes
+        aboutImage.style.position = 'relative';
+        aboutImage.style.marginLeft = '20px'; // Space to separate from the timeline
+
+
+        // Append images to the container
+        imageContainer.appendChild(shapeImage2); // Append the rotated shape first (back)
+        imageContainer.appendChild(shapeImage1); // Append the unrotated shape second (front)
+        imageContainer.appendChild(aboutImage);
+
+        // Append the image container to the content display
+        contentParagraph.appendChild(imageContainer);
+
+
+
+        // Create the timeline container next to the image
+        const timelineContainer = document.createElement('div');
+        timelineContainer.style.display = 'inline-block';
+        timelineContainer.style.verticalAlign = 'top';
+        timelineContainer.style.marginLeft = '40px'; // Space between image and timeline
+
+        // Create each box for the timeline
+        const degrees = [
+          { degree: "Bachelor's Degree in Physical Education", logoSrc: 'images/wingate.png' },
+          { degree: "Master's Degree in Business Administration", logoSrc: 'images/ono.png' },
+          { degree: "Master's in Educational Technologies at University of Haifa", logoSrc: 'images/haifa.png' }
+        ];
+
+        // Timeline boxes styling
+        const timelineContent = document.createElement('div');
+        timelineContent.style.display = 'flex';
+        timelineContent.style.alignItems = 'center'; // Align items center
+        timelineContent.style.position = 'relative'; // Set relative position for accurate circle alignment
+
+        const boxWidth = 200; // Width of each box
+        const boxMarginRight = 70; // Spacing between boxes
+
+        degrees.forEach(degreeInfo => {
+          const box = document.createElement('div');
+          box.style.width = `${boxWidth}px`;
+          box.style.height = '150px';
+          box.style.background = '#f0f0f0'; // Light background color for better contrast
+          box.style.boxShadow = 'inset 5px 5px 15px rgba(0, 0, 0, 0.3), inset -5px -5px 15px rgba(255, 255, 255, 0.6)'; // Concave effect
+          box.style.borderRadius = '10px'; // Rounded corners
+          box.style.textAlign = 'center';
+          box.style.padding = '10px';
+          box.style.marginRight = `${boxMarginRight}px`; // Spacing between boxes
+          box.style.display = 'flex';
+          box.style.flexDirection = 'column';
+          box.style.justifyContent = 'center';
+          box.style.alignItems = 'center';
+
+          // Add logo
+          const logo = document.createElement('img');
+          logo.src = degreeInfo.logoSrc; // Replace with actual paths
+          logo.alt = degreeInfo.degree;
+          logo.style.height = '80px';
+          logo.style.marginBottom = '10px';
+
+          // Add degree text
+          const degreeText = document.createElement('p');
+          degreeText.innerText = degreeInfo.degree;
+          degreeText.style.fontSize = '14px';
+
+          box.appendChild(logo);
+          box.appendChild(degreeText);
+
+          timelineContent.appendChild(box);
+        });
+
+
+        // Create the line with circles below the boxes
+        const line = document.createElement('div');
+        line.style.position = 'relative';
+        line.style.width = `${degrees.length * boxWidth + (degrees.length - 1) * boxMarginRight}px`; // Match line width with total boxes
+        line.style.height = '4px';
+        line.style.background = '#DEDEDE';
+        line.style.marginTop = '40px';
+
+        // Create circles
+        degrees.forEach((_, index) => {
+          const circle = document.createElement('div');
+          circle.style.position = 'absolute';
+          circle.style.width = '30px';
+          circle.style.height = '30px';
+          circle.style.background = '#A9B9DF';
+          circle.style.borderRadius = '50%';
+          circle.style.bottom = '-15px';
+
+          // Calculate left position to align with center of each box
+          const leftPosition = index * (boxWidth + boxMarginRight) + boxWidth / 2;
+          circle.style.left = `${leftPosition}px`;
+          circle.style.transform = 'translateX(-50%)';
+
+          line.appendChild(circle);
+        });
+
+        timelineContainer.appendChild(timelineContent);
+        timelineContainer.appendChild(line);
+
+        // Append timeline container to content display (assuming contentParagraph is the parent element)
+        contentParagraph.appendChild(timelineContainer);
+
+
+
+        // Create and append the paragraph
+        const aboutParagraph = document.createElement('p');
+        aboutParagraph.innerText = "As a physical education student, I encountered difficulty in applying and understanding body movements and memorizing the names of the muscles. During my master's degree studies at the University of Haifa, I participated in a computational thinking course, which opened up to me a new world of ways of thinking and technological tools. From this course the website was born, with the aim of helping people, teachers and students - to learn and understand the muscles and movements in a more experiential, interesting and effective way. The site is used by me as part of my thesis, in which I examine whether the use of the site helps users better understand the movements and muscles, and perhaps even improve their performance as a result. My ambition is that the site will develop and become a significant learning tool in the field of physical education, and that it will help people who do not necessarily come from the world of sports to get to know their bodies better and the exercises they perform.";
+
+        // Append the paragraph
+        contentParagraph.appendChild(document.createElement('br')); // Line break before the paragraph
+        contentParagraph.appendChild(aboutParagraph);
+      }
+
+    }
+
+    // Load the header.html into the placeholder div
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header-placeholder').innerHTML = data;
+      });
+
+  </script>
+
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="auth.js"></script>
+<script type="module" src="language-handler.js"></script>
+
+
+
+</body>
+
+</html>
