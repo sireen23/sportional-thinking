@@ -9,6 +9,8 @@
       "outcome": "elbow_flexion.mp4",
       "info": "Target muscles: Brachialis, Brachioradialis, Biceps Brachii. Common mistakes: not using scapular stabilization, movement of the back"
   },
+
+
   {
       "start_position": "standing",
       "repeat": 10,
@@ -75,7 +77,7 @@
       "movement": "extension",
       "contenttype": "video",
       "outcome": "hip_extension.mp4",
-      "info": "Target muscles: Hamstrings, Gluteus Maximus. Common mistakes: movement of the back"
+      "info": "Target muslces: Hamstrings, Gluteus Maximus. Common mistakes: movement of the back"
   },
   {
       "start_position": "standing",
@@ -85,7 +87,7 @@
       "movement": "flexion",
       "contenttype": "video",
       "outcome": "shoulder_flexion.mp4",
-      "info": "Target muscles: Coracobrachialis, Clavicular part of pectoralis major, Anterior Deltoid. Common mistakes: shoulder internal rotation"
+      "info": "Target muslces: Coracobrachialis, Clavicular part of pectoralis major, Anterior Deltoid. Common mistakes: shoulder inretnal rotation."
   },
   {
       "start_position": "standing",
@@ -210,7 +212,7 @@
         "movement": "flexion",
         "contenttype": "video",
         "outcome": "elbow_flexion_onFour.mp4",
-        "info": "Target muscles: Rectus abdominis, external oblique, internal oblique. Common mistakes: collapse of pelvis"
+        "info": "Target muslces: Rectus abdominis, external oblique, internal oblique. Common mistakes: collapse of pelvis"
     },
     {
         "start_position": "standing on four",

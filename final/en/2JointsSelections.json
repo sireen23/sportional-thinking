@@ -481,6 +481,16 @@
         "start_position": "standing",
         "repeat": 10,
         "joints": 2,
+        "organs": ["upper body part", "shoulder"],
+        "movements": ["extension", "extension"],
+        "contenttype": "picture",
+        "outcome": "17.png",
+        "info": "Its possible, but there are no exercises in this form"
+    },
+    {
+        "start_position": "standing",
+        "repeat": 10,
+        "joints": 2,
         "organs": ["knee", "pelvis"],
         "movements": ["flexion", "flexion"],
         "contenttype": "video",
@@ -945,7 +955,7 @@
             "organs": ["elbow", "shoulder"],
             "movements": ["extension", "flexion"],
             "outcome": "Not possible",
-            "info": "Elbow`s movement is not possible at this starting position"
+            "info": "Elbow's movement is not possible at this starting position"
         },
         {
             "start_position": "laying",
@@ -1059,17 +1069,7 @@
             "movements": ["flexion", "flexion"],
             "contenttype": "video",
             "outcome": "Jack_Knife_Sit_up.mp4",
-            "info": "It is also possible with bent knees. Target muscles: Rectus abdominis, Iliacus, Psoas major. Common mistakes: movement in the lumbar spine."
-        },
-        {
-            "start_position": "laying",
-            "repeat": 10,
-            "joints": 2,
-            "organs": ["pelvis", "upper body part"],
-            "movements": ["flexion", "flexion"],
-            "contenttype": "picture",
-            "outcome": "Jack_Knife_Sit_up.mp4",
-            "info": "It is also possible with bent knees. Target muscles: Rectus abdominis, Iliacus, Psoas major. Common mistakes: movement in the lumbar spine."
+            "info": "It is also possible with bent knees. Target muslces: Rectus abdominis, Iliacus,Psoas major.  Common mistakes: movement in the lumbar spine."
         },
         {
             "start_position": "laying",
@@ -1566,6 +1566,7 @@
 
 
 
+
             {
                 "start_position": "standing on four",
                 "repeat": 10,
@@ -1725,7 +1726,7 @@
                 "movements": ["flexion", "extension"],
                 "contenttype": "video",
                 "outcome": "push_ups.mp4",
-                "info": "Target muscles: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
+                "info": "Target muslces: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
             },
             {
                 "start_position": "standing on four",
@@ -1735,7 +1736,7 @@
                 "movements": ["extension", "flexion"],
                 "contenttype": "video",
                 "outcome": "push_ups.mp4",
-                "info": "Target muscles: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
+                "info": "Target muslces: Pectoralis Major, Sternal Head. Common mistakes: adduction and abduction of the scapula, extending the back"
             },
 
 
