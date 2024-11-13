@@ -1,0 +1,202 @@
+{
+    "header": {
+        "siteTitle": "חשיבה ספורטיבית",
+        "navWorkouts": "אימונים",
+        "navLibrary": "ספרייה",
+        "navAbout": "על האתר",
+        "btnLogin": "התחברות",
+        "btnSignup": "הרשמה",
+        "optionEnglish": "אנגלית",
+        "optionHebrew": "עברית"
+    },
+    "index": {
+        "mainTitle": "שנה את מסע האימונים שלך עם תובנות תנועה",
+        "secondaryTitle": "חווה דרך חדשה לשלוט במשימות אימונים על ידי הבנת כל תנועת שריר ושיפור הלמידה שלך באמצעות מודלים חזותיים מתקדמים ומשוב מותאם אישית.",
+        "textBox1": "התחל את ניתוח האימונים שלך",
+        "textBox2": "חקור תנועות שרירים",
+        "textBox3": "בנה משימות מותאמות אישית"
+    },
+    "workouts": {
+        "startPosition": "מנח גוף התחלתי",
+        "repeat": "חזרות",
+        "addJoint": "מספר מפרקים",
+        "organ": "איבר",
+        "movement": "תנועה",
+        "triangleButton1": "עמידה",
+        "triangleButton2": "שכיבה",
+        "triangleButton3": "עמידה על ארבע",
+        "videoInfo": "נתונים ומידע - שרירים פעילים, מספר חזרות לכל שריר, טעויות נפוצות"
+    },
+    "about": {
+        "purpose": {
+            "title": "Purpose and Background",
+            "paragraph": "This website addresses a need in physical education for an interactive, practical way to understand body movements and muscle engagement. Traditional fitness apps focus on exercises but often lack a component to educate users on the 'how' and 'why' behind each movement. This platform, therefore, provides a space where students, teachers, and fitness enthusiasts can build their understanding of physical activities through hands-on coding and visual feedback.",
+            "showCarousel": true
+        },
+        "howItWorks": {
+            "title": "How It Works",
+            "paragraph": "Our website guides users through building exercises step-by-step using block-based coding, enabling them to customize exercises and learn which body parts and muscles are active in each movement. As users assemble exercises with the coding blocks, they can preview an animation of the exercise, which helps them visualize muscle engagement and body mechanics in real time.",
+            "showPuzzle": true
+        },
+        "researchMentors": {
+            "title": "Research Mentors",
+            "mentors": [
+                {
+                    "name": "Prof. Sharona T. Levi",
+                    "title": "Researcher at the Faculty of Education, University of Haifa",
+                    "focus": "Focuses on developing learning of complex systems and deepening scientific understanding through simulations."
+                },
+                {
+                    "name": "Prof. Roni Lidor",
+                    "title": "Lecturer and Researcher at the Faculty of Movement and Sports Sciences, Levinsky-Wingate Academic Center",
+                    "focus": "Focuses on the study of motor learning processes, particularly the execution, acquisition, and transfer of closed motor skills with internal rhythm."
+                }
+            ]
+        },
+        "selfComparison": {
+            "title": "Self-Comparison Tool",
+            "paragraph": "Users can film themselves performing exercises and then compare their movements side-by-side with an animated guide. This tool promotes self-correction and gradual improvement in technique, helping users build confidence and improve accuracy.",
+            "image": {
+                "src": "images/comparing.png",
+                "alt": "Self Comparison Illustration",
+                "style": {
+                    "width": "100%",
+                    "marginTop": "10px"
+                }
+            }
+        },
+        "computationalThinking": {
+            "title": "Benefits of Computational Thinking",
+            "paragraph": "By integrating computational thinking with physical activity, our platform enables users to approach fitness with a problem-solving mindset. This coding-based approach not only engages users but also fosters:",
+            "infographic": [
+                {
+                    "text": "Enhanced Understanding of Movements",
+                    "borderColor": "#C8C8C8"
+                },
+                {
+                    "text": "Increased Retention through Active Learning",
+                    "borderColor": "#8BC34A"
+                },
+                {
+                    "text": "Higher Engagement with Interactive Elements",
+                    "borderColor": "#03A9F4"
+                },
+                {
+                    "text": "Improved Confidence in Physical Education",
+                    "borderColor": "#FFC107"
+                }
+            ]
+        }
+    },
+    "connecting": {
+        "createAccount": "צור חשבון",
+        "signIn": "התחברות",
+        "welcomeBack": "ברוך שובך",
+        "helloFriend": "שלום, חבר!",
+        "orUseEmailRegistration": "או השתמש בדוא\"ל שלך להרשמה",
+        "useEmailRegistration": "או השתמש באימייל כדי להתחבר",
+        "orUseEmailPassword": "או השתמש בסיסמה שלך",
+        "namePlaceholder": "שם",
+        "emailPlaceholder": "דוא\"ל",
+        "passwordPlaceholder": "סיסמה",
+        "phonePlaceholder": "מספר טלפון",
+        "selectGender": "בחר מגדר",
+        "male": "זכר",
+        "female": "נקבה",
+        "preferNotToSay": "מעדיף לא לענות",
+        "selectAgeRange": "בחר טווח גילאים",
+        "age14_17": "14-17",
+        "age18_21": "18-21",
+        "age22_30": "22-30",
+        "age30_40": "30-40",
+        "age40Plus": "40+",
+        "signUpButton": "הירשם",
+        "forgotPassword": "שכחת סיסמה?",
+        "signInButton": "התחברות",
+        "enterPersonalDetails": "הזן את הפרטים האישיים שלך כדי להשתמש בכל התכונות באתר",
+        "registerPersonalDetails": "הרשם עם הפרטים האישיים שלך כדי להשתמש בכל התכונות באתר",
+        "signinEmailPlaceholder": "דוא\"ל",
+        "signinPasswordPlaceholder": "סיסמה",
+        "forgotPasswordText": "שכחת סיסמה?",
+        "submitSignin": "התחברות",
+        "welcomeBackTitle": "ברוך שובך",
+        "welcomeBackDescription": "הזן את הפרטים האישיים שלך כדי להשתמש בכל התכונות באתר",
+        "helloFriendTitle": "שלום, חבר!",
+        "helloFriendDescription": "הרשם עם הפרטים האישיים שלך כדי להשתמש בכל התכונות באתר",
+        "submitSignup": "הירשם",
+        "createAccountTitle": "צור חשבון",
+        "selectGenderOption": "בחר מגדר",
+        "maleOption": "זכר",
+        "femaleOption": "נקבה",
+        "preferNotToSayOption": "מעדיף לא לענות",
+        "selectAgeRangeOption": "בחר טווח גילאים",
+        "age14To17Option": "14-17",
+        "age18To21Option": "18-21",
+        "age22To30Option": "22-30",
+        "age30To40Option": "30-40",
+        "age40PlusOption": "40+",
+        "signinSocialText": "או השתמש באימייל וסיסמה"
+    },
+
+    "library": {
+        "exerciseLibrary": "ספריית תרגילים",
+        "exerciseLibraryHeader": "ספריית תרגילים",
+        "exerciseLibraryDescription": "מצא תרגילים המתאימים למטרות האימון שלך והתאם אותם לצרכיך.",
+        "filtering": "סינון",
+        "bodyPosition": "תנוחת גוף",
+        "numberOfJoints": "מספר מפרקים",
+        "organs": "איברים",
+        "movements": "תנועות",
+        "standing": "עמידה",
+        "laying": "שכיבה",
+        "standingOnFour": "עמידה על ארבע",
+        "oneJoint": "מפרק אחד",
+        "twoJoints": "שני מפרקים",
+        "allJoints": "הכל",
+        "knee": "ברך",
+        "elbow": "מרפק",
+        "pelvis":"ירך",
+        "upperBodyPart": "חלק עליון של הגוף",
+        "shoulder": "כתף",
+        "flexion": "כפיפה",
+        "extension": "פשיטה"
+    },
+    "history": {
+        "historyExercisesTitle": "היסטוריית תרגילים",
+        "allExercisesFilter": "כל התרגילים",
+        "sortByDateFilter": "מיין לפי תאריך",
+        "initialPosition": "מנח גוף התחלתי",
+        "joints": "מפרקים",
+        "organs": "איברים",
+        "movements": "תנועות",
+        "date": "תאריך",
+        "detailsTitle": "פרטים"
+    },
+    "sidebar": {
+        "profile": "פרופיל",
+        "exerciseHistory": "היסטוריית תרגילים",
+        "favorites": "מועדפים",
+        "progressIndicator": "מדד התקדמות",
+        "logout": "התנתק"
+    },
+    "profile":{
+        "profileFullName": "שם מלא",
+        "profileEmail": "אימייל",
+        "selectAgeRange": "בחר טווח גילאים",
+        "age14to17": "14-17",
+        "age18to21": "18-21",
+        "age22to30": "22-30",
+        "age30to40": "30-40",
+        "age40Plus": "40+",
+        "profileGender": "מגדר",
+        "selectGender": "בחר מגדר",
+        "genderMale": "זכר",
+        "genderFemale": "נקבה",
+        "genderPreferNotToSay": "מעדיף לא לענות",
+        "UploadImage":"הוסף תמונה",
+        "AddIcon":"הוסף אייקון",
+        "saveChanges":"שמור שינויים",
+        "cancel":"ביטול"
+    }
+    
+}

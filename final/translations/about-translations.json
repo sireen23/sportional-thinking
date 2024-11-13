@@ -1,0 +1,18 @@
+{
+    "en": {
+      "about": {
+        "title": "About Me - Shir Perkis Amir - Project Creator and Researcher",
+        "content": "As a physical education student, I encountered difficulty in understanding...",
+        "additionalContent": {
+          "imageSrc": "images/shir_profile.png",
+          "degrees": [
+            {
+              "degree": "Bachelor's Degree in Physical Education",
+              "logoSrc": "images/wingate.png"
+            }
+          ]
+        }
+      }
+    }
+  }
+  
