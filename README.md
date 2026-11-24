@@ -17,7 +17,6 @@ The platform combines visual learning with customizable training tools to enhanc
 - **User Profile:** Manage personal information and access saved workout history.
 - **Visual Learning:** Understand muscle movements through visual models.
 - **Multilingual Support:** Available in English and Hebrew.
-- **Responsive Design:** Accessible across desktop and mobile devices.
 - **Data Persistence:** Store and retrieve user and workout data using Firebase.
 
 ## Technologies Used
