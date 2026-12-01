@@ -4,11 +4,7 @@
 
 Sportional Thinking is an interactive fitness web application designed to help users understand muscle movements, explore exercises, create personalized workouts, and track their training history.
 
-The platform combines visual learning with customizable training tools to enhance the workout experience.
-
-## Live Website
-
-[Visit Sportional Thinking](https://sportional-thinking-f5139.web.app/)
+Developed as an academic project for a real client at the University of Haifa, the project received a grade of **100/100** and an instructor recommendation.
 
 ## Key Features
 
@@ -27,6 +23,6 @@ The platform combines visual learning with customizable training tools to enhanc
 - Firebase
 - Firebase Hosting
 
-## Repository Access
+## Repository Information
 
-The source code is private, but the application is accessible through the live website.
+This repository contains a modified version of the original academic project, presented for portfolio purposes.
