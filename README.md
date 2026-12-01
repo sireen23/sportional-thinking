@@ -26,3 +26,8 @@ Developed as an academic project for a real client at the University of Haifa, t
 ## Repository Information
 
 This repository contains a modified version of the original academic project, presented for portfolio purposes.
+
+## Live Demo
+
+[Visit Sportional Thinking](https://sportional-thinking-f5139.web.app/)
+
